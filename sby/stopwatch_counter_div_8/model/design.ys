@@ -1,0 +1,15 @@
+# running in sby/stopwatch_counter_div_8/src/
+read -sv -formal mod_n_counter.sv
+read -sv -formal cascade_counter.sv
+read -sv -formal restartable_rate_generator.sv
+read -sv -formal stopwatch_counter.sv
+read -sv -formal stopwatch_counter_assert.sv
+
+chparam -set CYCLES_PER_SECOND 800 stopwatch_counter_assert
+
+prep -top stopwatch_counter_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

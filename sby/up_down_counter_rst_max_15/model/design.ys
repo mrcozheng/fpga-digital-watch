@@ -1,0 +1,14 @@
+# running in sby/up_down_counter_rst_max_15/src/
+read -sv -formal up_down_counter_rst.sv
+read -sv -formal up_down_counter_rst_assert.sv
+
+chparam -set MAX 15 up_down_counter_rst_assert
+chparam -set WIDTH 4 up_down_counter_rst_assert
+
+
+prep -top up_down_counter_rst_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

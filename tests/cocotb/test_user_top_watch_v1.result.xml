@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161296" />
+    <testcase name="test_timekeeping" classname="tb_user_top_watch_v1" file="/workspace/tests/cocotb/tb_user_top_watch_v1.py" lineno="28" time="0.46555209159851074" sim_time_ns="107991.0" ratio_time="231963.30109742214" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,433 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: up_down_counter_rst.sv
+Parsing formal SystemVerilog input from `up_down_counter_rst.sv' to AST representation.
+Storing AST representation for module `$abstract\up_down_counter_rst'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: up_down_counter_rst_assert.sv
+Parsing formal SystemVerilog input from `up_down_counter_rst_assert.sv' to AST representation.
+Storing AST representation for module `$abstract\up_down_counter_rst_assert'.
+Successfully finished Verilog frontend.
+Parameter \MAX = 15
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\up_down_counter_rst_assert'.
+Parameter \MAX = 15
+Generating RTLIL representation for module `$paramod\up_down_counter_rst_assert\MAX=32'00000000000000000000000000001111'.
+Parameter \WIDTH = 4
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\up_down_counter_rst_assert'.
+Parameter \WIDTH = 4
+Generating RTLIL representation for module `$paramod\up_down_counter_rst_assert\WIDTH=32'00000000000000000000000000000100'.
+
+5. Executing PREP pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\up_down_counter_rst_assert'.
+Generating RTLIL representation for module `\up_down_counter_rst_assert'.
+
+5.2.1. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Parameter \MAX = 15
+Parameter \WIDTH = 4
+
+5.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\up_down_counter_rst'.
+Parameter \MAX = 15
+Parameter \WIDTH = 4
+Generating RTLIL representation for module `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst'.
+
+5.2.3. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst
+
+5.2.4. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst
+Removing unused module `$abstract\up_down_counter_rst_assert'.
+Removing unused module `$abstract\up_down_counter_rst'.
+Removed 2 unused modules.
+Module up_down_counter_rst_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5.3. Executing PROC pass (convert processes to netlists).
+
+5.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $proc$up_down_counter_rst.sv:15$298 in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Removed a total of 0 dead cases.
+
+5.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 24 assignments to connections.
+
+5.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:0$303'.
+  Set init value: \count = 4'0000
+Found init rule in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$296'.
+  Set init value: $formal$up_down_counter_rst_assert.sv:71$219_EN = 1'0
+Found init rule in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$294'.
+  Set init value: $formal$up_down_counter_rst_assert.sv:63$218_EN = 1'0
+Found init rule in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$292'.
+  Set init value: $formal$up_down_counter_rst_assert.sv:56$217_EN = 1'0
+Found init rule in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$290'.
+  Set init value: $formal$up_down_counter_rst_assert.sv:51$216_EN = 1'0
+
+5.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~9 debug messages>
+
+5.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:0$303'.
+Creating decoders for process `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:15$298'.
+     1/1: $0\count[3:0]
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$296'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$294'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$292'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$290'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$286'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$283'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$280'.
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+     1/2: $0$formal$up_down_counter_rst_assert.sv:71$219_EN[0:0]$264
+     2/2: $0$formal$up_down_counter_rst_assert.sv:71$219_CHECK[0:0]$263
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+     1/2: $0$formal$up_down_counter_rst_assert.sv:63$218_EN[0:0]$247
+     2/2: $0$formal$up_down_counter_rst_assert.sv:63$218_CHECK[0:0]$246
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+     1/2: $0$formal$up_down_counter_rst_assert.sv:56$217_EN[0:0]$235
+     2/2: $0$formal$up_down_counter_rst_assert.sv:56$217_CHECK[0:0]$234
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+     1/2: $0$formal$up_down_counter_rst_assert.sv:51$216_EN[0:0]$227
+     2/2: $0$formal$up_down_counter_rst_assert.sv:51$216_CHECK[0:0]$226
+Creating decoders for process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:45$220'.
+
+5.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:48$214_CHECK' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$286'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:48$214_EN' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$286'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:42$211_CHECK' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$283'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:42$211_EN' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$283'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:41$209_CHECK' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$280'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:41$209_EN' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$280'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:45$213_CHECK' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:45$220'.
+No latch inferred for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:45$213_EN' from process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:45$220'.
+
+5.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.\count' using process `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:15$298'.
+  created $dff cell `$procdff$335' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.\wrap_down' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$336' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:69$206$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$337' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:70$207$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$338' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:71$208$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$339' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:71$219_CHECK' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$340' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:71$219_EN' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+  created $dff cell `$procdff$341' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.\wrap_up' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$342' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:61$203$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$343' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:62$204$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$344' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:63$205$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$345' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:63$218_CHECK' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$346' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:63$218_EN' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+  created $dff cell `$procdff$347' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:55$201$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+  created $dff cell `$procdff$348' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:56$202$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+  created $dff cell `$procdff$349' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:56$217_CHECK' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+  created $dff cell `$procdff$350' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:56$217_EN' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+  created $dff cell `$procdff$351' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$past$up_down_counter_rst_assert.sv:51$200$0' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+  created $dff cell `$procdff$352' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:51$216_CHECK' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+  created $dff cell `$procdff$353' with positive edge clock.
+Creating register for signal `\up_down_counter_rst_assert.$formal$up_down_counter_rst_assert.sv:51$216_EN' using process `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+  created $dff cell `$procdff$354' with positive edge clock.
+
+5.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:0$303'.
+Found and cleaned up 5 empty switches in `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:15$298'.
+Removing empty process `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.$proc$up_down_counter_rst.sv:15$298'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$296'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$294'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$292'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$290'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$286'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$283'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:0$280'.
+Found and cleaned up 1 empty switch in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:68$259'.
+Found and cleaned up 1 empty switch in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:60$242'.
+Found and cleaned up 1 empty switch in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:54$231'.
+Found and cleaned up 1 empty switch in `\up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:51$224'.
+Removing empty process `up_down_counter_rst_assert.$proc$up_down_counter_rst_assert.sv:45$220'.
+Cleaned up 9 empty switches.
+
+5.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+<suppressed ~1 debug messages>
+Optimizing module up_down_counter_rst_assert.
+<suppressed ~4 debug messages>
+
+5.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Optimizing module up_down_counter_rst_assert.
+
+5.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+Finding unused cells or wires in module \up_down_counter_rst_assert..
+Removed 2 unused cells and 57 unused wires.
+<suppressed ~6 debug messages>
+
+5.6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst...
+Checking module up_down_counter_rst_assert...
+Found and reported 0 problems.
+
+5.7. Executing OPT pass (performing simple optimizations).
+
+5.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Optimizing module up_down_counter_rst_assert.
+
+5.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst'.
+Finding identical cells in module `\up_down_counter_rst_assert'.
+<suppressed ~38 debug messages>
+Removed a total of 13 cells.
+
+5.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \up_down_counter_rst_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+5.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+  Optimizing cells in module \up_down_counter_rst_assert.
+Performed a total of 0 changes.
+
+5.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst'.
+Finding identical cells in module `\up_down_counter_rst_assert'.
+Removed a total of 0 cells.
+
+5.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+Finding unused cells or wires in module \up_down_counter_rst_assert..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+5.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Optimizing module up_down_counter_rst_assert.
+
+5.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \up_down_counter_rst_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+5.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+  Optimizing cells in module \up_down_counter_rst_assert.
+Performed a total of 0 changes.
+
+5.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst'.
+Finding identical cells in module `\up_down_counter_rst_assert'.
+Removed a total of 0 cells.
+
+5.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+Finding unused cells or wires in module \up_down_counter_rst_assert..
+
+5.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Optimizing module up_down_counter_rst_assert.
+
+5.7.14. Finished OPT passes. (There is nothing left to do.)
+
+5.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 28 bits (of 32) from port B of cell up_down_counter_rst_assert.$le$up_down_counter_rst_assert.sv:45$223 ($le).
+Removed top 31 bits (of 32) from port B of cell up_down_counter_rst_assert.$sub$up_down_counter_rst_assert.sv:71$269 ($sub).
+Removed top 27 bits (of 32) from port Y of cell up_down_counter_rst_assert.$sub$up_down_counter_rst_assert.sv:71$269 ($sub).
+Removed top 31 bits (of 32) from port B of cell up_down_counter_rst_assert.$add$up_down_counter_rst_assert.sv:63$252 ($add).
+Removed top 27 bits (of 32) from port Y of cell up_down_counter_rst_assert.$add$up_down_counter_rst_assert.sv:63$252 ($add).
+Removed top 27 bits (of 32) from port B of cell up_down_counter_rst_assert.$eq$up_down_counter_rst_assert.sv:63$253 ($eq).
+Removed top 27 bits (of 32) from wire up_down_counter_rst_assert.$add$up_down_counter_rst_assert.sv:63$252_Y.
+
+5.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+Finding unused cells or wires in module \up_down_counter_rst_assert..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.11. Executing OPT pass (performing simple optimizations).
+
+5.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst.
+Optimizing module up_down_counter_rst_assert.
+
+5.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst'.
+Finding identical cells in module `\up_down_counter_rst_assert'.
+Removed a total of 0 cells.
+
+5.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst..
+Finding unused cells or wires in module \up_down_counter_rst_assert..
+
+5.11.4. Finished fast OPT passes.
+
+5.12. Printing statistics.
+
+=== $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst ===
+
+   Number of wires:                 14
+   Number of wire bits:             38
+   Number of public wires:           5
+   Number of public wire bits:       8
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $logic_not                      1
+     $mux                            5
+     $sub                            1
+
+=== up_down_counter_rst_assert ===
+
+   Number of wires:                 56
+   Number of wire bits:            103
+   Number of public wires:           6
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 59
+     $add                            1
+     $assert                         7
+     $dff                           17
+     $eq                             4
+     $initstate                      1
+     $le                             1
+     $logic_and                     11
+     $logic_not                      5
+     $logic_or                       2
+     $mux                            8
+     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst      1
+     $sub                            1
+
+=== design hierarchy ===
+
+   up_down_counter_rst_assert        1
+     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst      1
+
+   Number of wires:                 70
+   Number of wire bits:            141
+   Number of public wires:          11
+   Number of public wire bits:      17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 68
+     $add                            2
+     $assert                         7
+     $dff                           18
+     $eq                             4
+     $ge                             1
+     $initstate                      1
+     $le                             1
+     $logic_and                     11
+     $logic_not                      6
+     $logic_or                       2
+     $mux                           13
+     $sub                            2
+
+5.13. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst...
+Checking module up_down_counter_rst_assert...
+Found and reported 0 problems.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst
+
+6.2. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$6ab9ef0cde1e0dc6c6a31882d7ec2cffad4455ff\up_down_counter_rst
+Removed 0 unused modules.
+Module up_down_counter_rst_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7. Executing jny backend.
+
+8. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 20316f860c, CPU: user 0.04s system 0.02s, MEM: 14.94 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 19% 6x opt_expr (0 sec), 15% 5x opt_clean (0 sec), ...

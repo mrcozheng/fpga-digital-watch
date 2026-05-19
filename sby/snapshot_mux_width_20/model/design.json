@@ -1,0 +1,468 @@
+{
+  "$schema": "https://raw.githubusercontent.com/YosysHQ/yosys/master/misc/jny.schema.json",
+  "generator": "Yosys 0.33 (git sha1 2584903a060)",
+  "version": "0.0.1",
+  "invocation": "write_jny -no-connections ../model/design.json ",
+  "features": ["attributes", "properties"],
+  "modules": [
+      {
+        "name": "$paramod\\snapshot_mux\\WIDTH=s32'00000000000000000000000000010100",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [20, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$70",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "snapshot_mux.sv:31.9-31.13|snapshot_mux.sv:31.5-35.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000010100"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [20, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$86",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "snapshot_mux.sv:20.3-25.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000010100"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "dynports": "00000000000000000000000000000001",
+            "hdlname": "\\snapshot_mux",
+            "src": "snapshot_mux.sv:3.1-38.10"
+        }
+      },
+      {
+        "name": "snapshot_mux_assert",
+        "cell_sorts": [
+          {
+            "type": "$paramod\\snapshot_mux\\WIDTH=s32'00000000000000000000000000010100",
+            "ports": [
+                {
+                  "name": "clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "d",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "hold",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "q",
+                  "direction": "",
+                  "range": [20, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "u_dut",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "snapshot_mux_assert.sv:14.5-19.4"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$74",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:37.15-37.19|snapshot_mux_assert.sv:37.11-37.37"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$76",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:37.15-37.19|snapshot_mux_assert.sv:37.11-37.37"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$78",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.29-40.43|snapshot_mux_assert.sv:40.25-40.68"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$80",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.29-40.43|snapshot_mux_assert.sv:40.25-40.68"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$82",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:34.19-34.24|snapshot_mux_assert.sv:34.15-34.59"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$84",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:34.19-34.24|snapshot_mux_assert.sv:34.15-34.59"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_and",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_and$snapshot_mux_assert.sv:40$51",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.29-40.43"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [20, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$87",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.3-40.68"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000010100"
+                  }
+                },
+                {
+                  "name": "$procdff$88",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.3-40.68"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$89",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.3-40.68"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$initstate",
+            "ports": [
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$initstate$33",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "snapshot_mux_assert.sv:0.0-0.0"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$snapshot_mux_assert.sv:37$62",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:37.29-37.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000010100",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$snapshot_mux_assert.sv:40$50",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.29-40.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [20, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$snapshot_mux_assert.sv:34$45",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:34.51-34.57"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000010100",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000010100",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$snapshot_mux_assert.sv:40$52",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.53-40.66"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000010100",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000010100",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assert",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assert$snapshot_mux_assert.sv:31$53",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:31.10-31.29"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$snapshot_mux_assert.sv:37$54",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:37.20-37.36"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$snapshot_mux_assert.sv:40$55",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:40.44-40.67"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_transparency",
+                  "attributes": {
+                    "src": "snapshot_mux_assert.sv:34.26-34.58"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "hdlname": "\\snapshot_mux_assert",
+            "dynports": "00000000000000000000000000000001",
+            "top": "00000000000000000000000000000001",
+            "src": "snapshot_mux_assert.sv:3.1-42.10"
+        }
+      }
+  ]
+}

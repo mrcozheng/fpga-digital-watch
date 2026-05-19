@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-12T02:55:44" hostname="b7d85176865a" package="up_down_counter_rst" id="0" name="max_4" tests="7" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="max_4" name="build execution" time="0">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:41.10-41.28" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:41.10-41.28" id="$assert$up_down_counter_rst_assert.sv:41$277">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:45.14-45.36" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:45.14-45.36" id="$assert$up_down_counter_rst_assert.sv:45$279">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:71.7-71.69" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:71.7-71.69" id="a_count_down">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:63.7-63.65" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:63.7-63.65" id="a_count_up">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:56.7-56.46" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:56.7-56.46" id="a_hold">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:48.11-48.39" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:48.11-48.39" id="a_init">
+</testcase>
+<testcase classname="max_4" name="Property ASSERT in up_down_counter_rst_assert at up_down_counter_rst_assert.sv:51.51-51.80" time="0" type="ASSERT" location="up_down_counter_rst_assert.sv:51.51-51.80" id="a_reset">
+</testcase>
+<system-out>SBY  2:55:43 [sby/up_down_counter_rst_max_4] Removing directory '/workspace/sby/up_down_counter_rst_max_4'.
+SBY  2:55:43 [sby/up_down_counter_rst_max_4] Copy '/workspace/rtl/up_down_counter_rst.sv' to '/workspace/sby/up_down_counter_rst_max_4/src/up_down_counter_rst.sv'.
+SBY  2:55:43 [sby/up_down_counter_rst_max_4] Copy '/workspace/sby/up_down_counter_rst_assert.sv' to '/workspace/sby/up_down_counter_rst_max_4/src/up_down_counter_rst_assert.sv'.
+SBY  2:55:43 [sby/up_down_counter_rst_max_4] engine_0: smtbmc z3
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] base: starting process &quot;cd sby/up_down_counter_rst_max_4/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] base: finished (returncode=0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] prep: starting process &quot;cd sby/up_down_counter_rst_max_4/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] prep: finished (returncode=0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] smt2: starting process &quot;cd sby/up_down_counter_rst_max_4/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] smt2: finished (returncode=0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: starting process &quot;cd sby/up_down_counter_rst_max_4; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: starting process &quot;cd sby/up_down_counter_rst_max_4; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: finished (returncode=0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: ##   0:00:00  Status: passed
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: finished (returncode=0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] engine_0.induction: Status returned by engine for induction: pass
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: engine_0 did not produce any traces
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] summary: successful proof by k-induction.
+SBY  2:55:44 [sby/up_down_counter_rst_max_4] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

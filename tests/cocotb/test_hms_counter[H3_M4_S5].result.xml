@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161277" />
+    <testcase name="test_hms_counter" classname="tb_hms_counter" file="/workspace/tests/cocotb/tb_hms_counter.py" lineno="27" time="0.004659891128540039" sim_time_ns="731.0" ratio_time="156870.61775390126" />
+  </testsuite>
+</testsuites>

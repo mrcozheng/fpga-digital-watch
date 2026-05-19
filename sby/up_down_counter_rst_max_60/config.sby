@@ -1,0 +1,19 @@
+[options]
+mode prove
+depth 3
+
+[engines]
+smtbmc z3
+
+[script]
+read -sv -formal up_down_counter_rst.sv
+read -sv -formal up_down_counter_rst_assert.sv
+
+chparam -set MAX 60 up_down_counter_rst_assert
+chparam -set WIDTH 6 up_down_counter_rst_assert
+
+prep -top up_down_counter_rst_assert
+
+[files]
+rtl/up_down_counter_rst.sv
+sby/up_down_counter_rst_assert.sv

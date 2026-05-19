@@ -1,0 +1,13 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161291" />
+    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.00017786026000976562" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0002913475036621094" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.0008502006530761719" sim_time_ns="111.0" ratio_time="130557.41559169938" />
+    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.002968311309814453" sim_time_ns="261.0" ratio_time="87928.78265060241" />
+    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.0008392333984375" sim_time_ns="111.0" ratio_time="132263.56363636363" />
+    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.001092672348022461" sim_time_ns="161.0" ratio_time="147345.17652192886" />
+    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.0009198188781738281" sim_time_ns="111.0" ratio_time="120675.93157076206" />
+    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.0043294429779052734" sim_time_ns="591.0000000000001" ratio_time="136507.16801585993" />
+  </testsuite>
+</testsuites>

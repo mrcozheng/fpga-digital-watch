@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-18T05:09:47" hostname="b7d85176865a" package="stopwatch_control" id="0" name="default" tests="13" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:40.16-41.33" time="0" type="ASSERT" location="stopwatch_control_assert.sv:40.16-41.33" id="$assert$stopwatch_control_assert.sv:40$133">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:41.34-42.36" time="0" type="ASSERT" location="stopwatch_control_assert.sv:41.34-42.36" id="$assert$stopwatch_control_assert.sv:41$134">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:42.37-43.30" time="0" type="ASSERT" location="stopwatch_control_assert.sv:42.37-43.30" id="$assert$stopwatch_control_assert.sv:42$135">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:65.30-65.94" time="0" type="ASSERT" location="stopwatch_control_assert.sv:65.30-65.94" id="a_enable_hold">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:60.27-60.93" time="0" type="ASSERT" location="stopwatch_control_assert.sv:60.27-60.93" id="a_enable_toggle">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:49.7-49.90" time="0" type="ASSERT" location="stopwatch_control_assert.sv:49.7-49.90" id="a_ignore">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:82.46-82.90" time="0" type="ASSERT" location="stopwatch_control_assert.sv:82.46-82.90" id="a_lap">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:76.28-76.89" time="0" type="ASSERT" location="stopwatch_control_assert.sv:76.28-76.89" id="a_lap_hold">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:88.61-88.95" time="0" type="ASSERT" location="stopwatch_control_assert.sv:88.61-88.95" id="a_lap_reset">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:94.7-94.73" time="0" type="ASSERT" location="stopwatch_control_assert.sv:94.7-94.73" id="a_reset">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:52.59-52.99" time="0" type="ASSERT" location="stopwatch_control_assert.sv:52.59-52.99" id="a_reset_isolated">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:97.32-97.82" time="0" type="ASSERT" location="stopwatch_control_assert.sv:97.32-97.82" id="a_rst_only">
+</testcase>
+<testcase classname="default" name="Property ASSERT in stopwatch_control_assert at stopwatch_control_assert.sv:70.27-70.91" time="0" type="ASSERT" location="stopwatch_control_assert.sv:70.27-70.91" id="a_ss_hold">
+</testcase>
+<system-out>SBY  5:09:46 [sby/stopwatch_control] Removing directory '/workspace/sby/stopwatch_control'.
+SBY  5:09:46 [sby/stopwatch_control] Copy '/workspace/rtl/stopwatch_control.sv' to '/workspace/sby/stopwatch_control/src/stopwatch_control.sv'.
+SBY  5:09:46 [sby/stopwatch_control] Copy '/workspace/sby/stopwatch_control_assert.sv' to '/workspace/sby/stopwatch_control/src/stopwatch_control_assert.sv'.
+SBY  5:09:46 [sby/stopwatch_control] engine_0: smtbmc z3
+SBY  5:09:46 [sby/stopwatch_control] base: starting process &quot;cd sby/stopwatch_control/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  5:09:47 [sby/stopwatch_control] base: finished (returncode=0)
+SBY  5:09:47 [sby/stopwatch_control] prep: starting process &quot;cd sby/stopwatch_control/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  5:09:47 [sby/stopwatch_control] prep: finished (returncode=0)
+SBY  5:09:47 [sby/stopwatch_control] smt2: starting process &quot;cd sby/stopwatch_control/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  5:09:47 [sby/stopwatch_control] smt2: finished (returncode=0)
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: starting process &quot;cd sby/stopwatch_control; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: starting process &quot;cd sby/stopwatch_control; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: finished (returncode=0)
+SBY  5:09:47 [sby/stopwatch_control] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: ##   0:00:00  Status: passed
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: finished (returncode=0)
+SBY  5:09:47 [sby/stopwatch_control] engine_0.induction: Status returned by engine for induction: pass
+SBY  5:09:47 [sby/stopwatch_control] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  5:09:47 [sby/stopwatch_control] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  5:09:47 [sby/stopwatch_control] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  5:09:47 [sby/stopwatch_control] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  5:09:47 [sby/stopwatch_control] summary: engine_0 did not produce any traces
+SBY  5:09:47 [sby/stopwatch_control] summary: successful proof by k-induction.
+SBY  5:09:47 [sby/stopwatch_control] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

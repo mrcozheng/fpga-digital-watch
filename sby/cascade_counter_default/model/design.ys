@@ -1,0 +1,12 @@
+# running in sby/cascade_counter_default/src/
+read -sv -formal mod_n_counter.sv
+read -sv -formal cascade_counter.sv
+read -sv -formal cascade_counter_assert.sv
+
+
+prep -top cascade_counter_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,18 @@
+# running in sby/cascade_counter_large/src/
+read -sv -formal mod_n_counter.sv
+read -sv -formal cascade_counter.sv
+read -sv -formal cascade_counter_assert.sv
+
+chparam -set N2 60 cascade_counter_assert
+chparam -set W2 6 cascade_counter_assert
+chparam -set N1 60 cascade_counter_assert
+chparam -set W1 6 cascade_counter_assert
+chparam -set N0 100 cascade_counter_assert
+chparam -set W0 7 cascade_counter_assert
+
+prep -top cascade_counter_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

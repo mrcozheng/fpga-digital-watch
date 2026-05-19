@@ -1,0 +1,14 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161268" />
+    <testcase name="test_port_widths" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="26" time="0.0004296302795410156" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_initial_pulse_on_press" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="36" time="0.0009291172027587891" sim_time_ns="41.0" ratio_time="44127.90967410829" />
+    <testcase name="test_pulse_low_when_button_low" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="60" time="0.0011458396911621094" sim_time_ns="131.0" ratio_time="114326.63836870578" />
+    <testcase name="test_no_repeat_on_short_press" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="71" time="0.0013949871063232422" sim_time_ns="121.0" ratio_time="86739.15296530508" />
+    <testcase name="test_first_repeat_fires_at_hold_cycles" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="98" time="0.0014040470123291016" sim_time_ns="111.0" ratio_time="79057.18186449312" />
+    <testcase name="test_repeat_pulse_one_cycle_wide" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="121" time="0.0014333724975585938" sim_time_ns="121.0" ratio_time="84416.29807052562" />
+    <testcase name="test_pulse_train_periodic" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="137" time="0.0019378662109375" sim_time_ns="171.0" ratio_time="88241.38582677166" />
+    <testcase name="test_no_pulse_after_release" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="169" time="0.002139568328857422" sim_time_ns="191.0" ratio_time="89270.34365946066" />
+    <testcase name="test_repeat_restarts_after_release" classname="tb_button_auto_repeat" file="/workspace/tests/cocotb/tb_button_auto_repeat.py" lineno="198" time="0.002605438232421875" sim_time_ns="241.0" ratio_time="92498.8345534407" />
+  </testsuite>
+</testsuites>

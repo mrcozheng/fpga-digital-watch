@@ -1,0 +1,170 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
+Used module:         $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+
+2.2. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
+Used module:         $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Removed 0 unused modules.
+Module cascade_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== cascade_counter_assert ===
+
+   Number of wires:                 95
+   Number of wire bits:            208
+   Number of public wires:          37
+   Number of public wire bits:     131
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                100
+     $add                            3
+     $anyinit                       19
+     $anyseq                         9
+     $assert                        10
+     $assume                         1
+     $eq                             9
+     $ff                             5
+     $initstate                      1
+     $logic_and                     10
+     $logic_not                      7
+     $logic_or                       5
+     $lt                             3
+     $mux                           16
+     $not                            1
+     $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter      1
+
+=== $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             40
+   Number of public wires:           5
+   Number of public wire bits:      17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             35
+   Number of public wires:           5
+   Number of public wire bits:      15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             26
+   Number of public wires:           8
+   Number of public wire bits:      24
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $eq                             2
+     $logic_and                      2
+     $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      2
+     $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      1
+
+=== design hierarchy ===
+
+   cascade_counter_assert            1
+     $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter      1
+       $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      2
+       $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      1
+
+   Number of wires:                135
+   Number of wire bits:            344
+   Number of public wires:          60
+   Number of public wire bits:     202
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                127
+     $add                            6
+     $anyinit                       19
+     $anyseq                         9
+     $assert                        10
+     $assume                         4
+     $eq                            11
+     $ff                             8
+     $ge                             3
+     $initstate                      1
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       5
+     $lt                             3
+     $mux                           25
+     $not                            4
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter.
+Creating SMT-LIBv2 representation of module cascade_counter_assert.
+
+End of script. Logfile hash: eefc6ec60b, CPU: user 0.01s system 0.01s, MEM: 15.07 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 64% 2x write_smt2 (0 sec), 22% 2x read_rtlil (0 sec), ...

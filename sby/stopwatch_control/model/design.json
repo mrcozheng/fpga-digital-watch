@@ -1,0 +1,1796 @@
+{
+  "$schema": "https://raw.githubusercontent.com/YosysHQ/yosys/master/misc/jny.schema.json",
+  "generator": "Yosys 0.33 (git sha1 2584903a060)",
+  "version": "0.0.1",
+  "invocation": "write_jny -no-connections ../model/design.json ",
+  "features": ["attributes", "properties"],
+  "modules": [
+      {
+        "name": "stopwatch_control",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$186",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "stopwatch_control.sv:42.11-42.25|stopwatch_control.sv:42.7-49.10"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$191",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "stopwatch_control.sv:41.9-41.18|stopwatch_control.sv:41.5-50.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$ternary$stopwatch_control.sv:34$177",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:34.32-34.83"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$257",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "stopwatch_control.sv:56.3-60.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$258",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "stopwatch_control.sv:56.3-60.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$259",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "stopwatch_control.sv:56.3-60.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$not$stopwatch_control.sv:34$176",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:34.51-34.66"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$not$stopwatch_control.sv:44$179",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:44.25-44.34"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_not$stopwatch_control.sv:21$168",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:21.51-21.60"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control.sv:22$170",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:22.44-22.60"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control.sv:30$172",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:30.33-30.48"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control.sv:30$173",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:30.52-30.61"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_and",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_and$stopwatch_control.sv:21$169",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:21.32-21.60"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control.sv:22$171",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:22.32-22.60"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control.sv:30$174",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:30.33-30.61"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control.sv:30$175",
+                  "attributes": {
+                    "src": "stopwatch_control.sv:30.33-30.74"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "hdlname": "\\stopwatch_control",
+            "src": "stopwatch_control.sv:3.1-62.10"
+        }
+      },
+      {
+        "name": "stopwatch_control_assert",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$193",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:97.19-97.30|stopwatch_control_assert.sv:97.15-97.83"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$195",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:97.19-97.30|stopwatch_control_assert.sv:97.15-97.83"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$197",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:93.9-93.30|stopwatch_control_assert.sv:93.5-94.74"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$199",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:93.9-93.30|stopwatch_control_assert.sv:93.5-94.74"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$201",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.11-88.59|stopwatch_control_assert.sv:88.7-88.96"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$203",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:87.9-87.15|stopwatch_control_assert.sv:87.5-89.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$205",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.11-88.59|stopwatch_control_assert.sv:88.7-88.96"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$207",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:87.9-87.15|stopwatch_control_assert.sv:87.5-89.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$209",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:82.11-82.44|stopwatch_control_assert.sv:82.7-82.91"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$211",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:81.9-81.15|stopwatch_control_assert.sv:81.5-83.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$213",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:82.11-82.44|stopwatch_control_assert.sv:82.7-82.91"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$215",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:81.9-81.15|stopwatch_control_assert.sv:81.5-83.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$217",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:76.11-76.26|stopwatch_control_assert.sv:76.7-76.90"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$219",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:75.9-75.15|stopwatch_control_assert.sv:75.5-77.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$221",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:76.11-76.26|stopwatch_control_assert.sv:76.7-76.90"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$223",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:75.9-75.15|stopwatch_control_assert.sv:75.5-77.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$225",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:70.11-70.25|stopwatch_control_assert.sv:70.7-70.92"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$227",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:69.9-69.15|stopwatch_control_assert.sv:69.5-71.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$229",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:70.11-70.25|stopwatch_control_assert.sv:70.7-70.92"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$231",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:69.9-69.15|stopwatch_control_assert.sv:69.5-71.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$233",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:65.11-65.28|stopwatch_control_assert.sv:65.7-65.95"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$235",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:64.9-64.15|stopwatch_control_assert.sv:64.5-65.95"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$237",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:65.11-65.28|stopwatch_control_assert.sv:65.7-65.95"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$239",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:64.9-64.15|stopwatch_control_assert.sv:64.5-65.95"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$241",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:60.11-60.25|stopwatch_control_assert.sv:60.7-60.94"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$243",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:59.9-59.15|stopwatch_control_assert.sv:59.5-60.94"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$245",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:60.11-60.25|stopwatch_control_assert.sv:60.7-60.94"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$247",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:59.9-59.15|stopwatch_control_assert.sv:59.5-60.94"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$249",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.29-52.57|stopwatch_control_assert.sv:52.25-52.100"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$251",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.29-52.57|stopwatch_control_assert.sv:52.25-52.100"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$253",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:48.9-48.53|stopwatch_control_assert.sv:48.5-49.91"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$255",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:48.9-48.53|stopwatch_control_assert.sv:48.5-49.91"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$ne",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$ne$stopwatch_control_assert.sv:60$74",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:60.53-60.92"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$ne$stopwatch_control_assert.sv:82$105",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:82.62-82.89"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "stopwatch_control",
+            "ports": [
+                {
+                  "name": "clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "counter_enable",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "counter_rst",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "lap_hold",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rise_lap",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rise_start_stop",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "u_dut",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "stopwatch_control_assert.sv:12.21-19.4"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_or",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_or$stopwatch_control_assert.sv:88$112",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.31-88.57"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:35$45",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:35.13-35.57"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:36$47",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:36.13-36.43"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:48$53",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:48.9-48.15"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:52$63",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.86-52.98"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:54$64",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:54.37-54.46"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:55$66",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:55.19-55.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:88$113",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.29-88.58"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:94$121",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:94.43-94.58"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$stopwatch_control_assert.sv:94$123",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:94.62-94.71"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_and",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:35$44",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:35.15-35.56"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:36$46",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:36.15-36.42"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:48$54",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:48.9-48.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:48$56",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:48.25-48.52"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:52$62",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.29-52.57"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:54$65",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:54.18-54.46"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:55$67",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:55.19-55.47"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:70$91",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:70.47-70.90"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:82$106",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:82.17-82.43"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:88$114",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.17-88.58"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:93$120",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:93.9-93.30"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:94$122",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:94.31-94.58"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:94$124",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:94.31-94.71"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$stopwatch_control_assert.sv:97$130",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:97.53-97.81"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$260",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:92.3-94.74"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$261",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:92.3-94.74"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$262",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:92.3-94.74"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$263",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:86.3-89.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$264",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:86.3-89.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$265",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:86.3-89.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$266",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:80.3-83.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$267",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:80.3-83.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$268",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:80.3-83.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$269",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:80.3-83.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$270",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:74.3-77.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$271",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:74.3-77.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$272",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:74.3-77.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$273",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:74.3-77.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$274",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:68.3-71.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$275",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:68.3-71.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$276",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:68.3-71.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$277",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:68.3-71.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$278",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:63.3-65.95"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$279",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:63.3-65.95"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$280",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:63.3-65.95"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$281",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:63.3-65.95"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$282",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:58.3-60.94"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$283",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:58.3-60.94"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$284",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:58.3-60.94"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$285",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:58.3-60.94"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$286",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.3-52.100"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$287",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.3-52.100"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$288",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.3-52.100"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$289",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:47.3-49.91"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$290",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:47.3-49.91"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000010"
+                  }
+                },
+                {
+                  "name": "$procdff$291",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:47.3-49.91"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$292",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:47.3-49.91"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$293",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.3-37.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$294",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.3-37.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$295",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.3-37.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$296",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.3-37.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$297",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.3-37.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$initstate",
+            "ports": [
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$initstate$1",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "stopwatch_control_assert.sv:0.0-0.0"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:41$143",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:41.13-41.32"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:42$144",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:42.13-42.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:43$145",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:43.13-43.29"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:49$55",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:49.26-49.89"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:65$82",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:65.54-65.93"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:70$89",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:70.47-70.74"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$stopwatch_control_assert.sv:76$98",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:76.49-76.88"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assume",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assume$stopwatch_control_assert.sv:34$131",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:34.30-35.58"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assume$stopwatch_control_assert.sv:35$132",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:35.59-36.44"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assert",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assert$stopwatch_control_assert.sv:40$133",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:40.16-41.33"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$stopwatch_control_assert.sv:41$134",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:41.34-42.36"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$stopwatch_control_assert.sv:42$135",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:42.37-43.30"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_enable_hold",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:65.30-65.94"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_enable_toggle",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:60.27-60.93"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_ignore",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:49.7-49.90"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_lap",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:82.46-82.90"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_lap_hold",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:76.28-76.89"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_lap_reset",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:88.61-88.95"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_reset",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:94.7-94.73"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_reset_isolated",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:52.59-52.99"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_rst_only",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:97.32-97.82"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_ss_hold",
+                  "attributes": {
+                    "src": "stopwatch_control_assert.sv:70.27-70.91"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "hdlname": "\\stopwatch_control_assert",
+            "top": "00000000000000000000000000000001",
+            "src": "stopwatch_control_assert.sv:3.1-99.10"
+        }
+      }
+  ]
+}

@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161295" />
+    <testcase name="test_up_down_counter" classname="tb_up_down_counter" file="/workspace/tests/cocotb/tb_up_down_counter.py" lineno="12" time="0.00299835205078125" sim_time_ns="361.0" ratio_time="120399.47073791349" />
+  </testsuite>
+</testsuites>

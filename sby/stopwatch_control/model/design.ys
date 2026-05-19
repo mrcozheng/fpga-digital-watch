@@ -1,0 +1,9 @@
+# running in sby/stopwatch_control/src/
+read -sv -formal stopwatch_control.sv
+read -sv -formal stopwatch_control_assert.sv
+prep -top stopwatch_control_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

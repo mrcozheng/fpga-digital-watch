@@ -1,0 +1,121 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \snapshot_mux_assert
+Used module:     $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100
+
+2.2. Analyzing design hierarchy..
+Top module:  \snapshot_mux_assert
+Used module:     $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100
+Removed 0 unused modules.
+Module snapshot_mux_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== snapshot_mux_assert ===
+
+   Number of wires:                 23
+   Number of wire bits:             80
+   Number of public wires:          10
+   Number of public wire bits:      67
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 25
+     $anyinit                        2
+     $anyseq                         3
+     $assert                         4
+     $assume                         1
+     $eq                             2
+     $ff                             1
+     $initstate                      1
+     $logic_and                      1
+     $logic_not                      2
+     $mux                            6
+     $not                            1
+     $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100      1
+
+=== $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100 ===
+
+   Number of wires:                  6
+   Number of wire bits:             63
+   Number of public wires:           5
+   Number of public wire bits:      62
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $assume                         1
+     $ff                             1
+     $mux                            1
+     $not                            1
+
+=== design hierarchy ===
+
+   snapshot_mux_assert               1
+     $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100      1
+
+   Number of wires:                 29
+   Number of wire bits:            143
+   Number of public wires:          15
+   Number of public wire bits:     129
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 28
+     $anyinit                        2
+     $anyseq                         3
+     $assert                         4
+     $assume                         2
+     $eq                             2
+     $ff                             2
+     $initstate                      1
+     $logic_and                      1
+     $logic_not                      2
+     $mux                            7
+     $not                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod\snapshot_mux\WIDTH=s32'00000000000000000000000000010100.
+Creating SMT-LIBv2 representation of module snapshot_mux_assert.
+
+End of script. Logfile hash: 96f46f6eb7, CPU: user 0.01s system 0.01s, MEM: 14.74 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 65% 2x write_smt2 (0 sec), 20% 2x read_rtlil (0 sec), ...

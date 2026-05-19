@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161285" />
+    <testcase name="test_pwm_generator" classname="tb_pwm_generator" file="/workspace/tests/cocotb/tb_pwm_generator.py" lineno="12" time="0.0027861595153808594" sim_time_ns="321.0" ratio_time="115212.35529693651" />
+  </testsuite>
+</testsuites>

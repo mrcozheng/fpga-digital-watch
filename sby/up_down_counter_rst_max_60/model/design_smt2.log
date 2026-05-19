@@ -1,0 +1,134 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst
+
+2.2. Analyzing design hierarchy..
+Top module:  \up_down_counter_rst_assert
+Used module:     $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst
+Removed 0 unused modules.
+Module up_down_counter_rst_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== up_down_counter_rst_assert ===
+
+   Number of wires:                 61
+   Number of wire bits:            118
+   Number of public wires:          23
+   Number of public wire bits:      43
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 65
+     $add                            1
+     $anyinit                       13
+     $anyseq                         4
+     $assert                         7
+     $assume                         1
+     $eq                             4
+     $ff                             4
+     $initstate                      1
+     $le                             1
+     $logic_and                     11
+     $logic_not                      5
+     $logic_or                       2
+     $mux                            8
+     $not                            1
+     $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst      1
+     $sub                            1
+
+=== $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst ===
+
+   Number of wires:                 15
+   Number of wire bits:             55
+   Number of public wires:           5
+   Number of public wire bits:      10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 12
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $logic_not                      1
+     $mux                            5
+     $not                            1
+     $sub                            1
+
+=== design hierarchy ===
+
+   up_down_counter_rst_assert        1
+     $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst      1
+
+   Number of wires:                 76
+   Number of wire bits:            173
+   Number of public wires:          28
+   Number of public wire bits:      53
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 76
+     $add                            2
+     $anyinit                       13
+     $anyseq                         4
+     $assert                         7
+     $assume                         2
+     $eq                             4
+     $ff                             5
+     $ge                             1
+     $initstate                      1
+     $le                             1
+     $logic_and                     11
+     $logic_not                      6
+     $logic_or                       2
+     $mux                           13
+     $not                            2
+     $sub                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$8b54fade60351555a3bb465570b32f0812819f59\up_down_counter_rst.
+Creating SMT-LIBv2 representation of module up_down_counter_rst_assert.
+
+End of script. Logfile hash: abdb1517f7, CPU: user 0.00s system 0.01s, MEM: 15.14 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 54% 2x write_smt2 (0 sec), 27% 2x read_rtlil (0 sec), ...

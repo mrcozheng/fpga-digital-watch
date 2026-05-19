@@ -1,0 +1,681 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: mod_n_counter.sv
+Parsing formal SystemVerilog input from `mod_n_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\mod_n_counter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: cascade_counter.sv
+Parsing formal SystemVerilog input from `cascade_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\cascade_counter'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: cascade_counter_assert.sv
+Parsing formal SystemVerilog input from `cascade_counter_assert.sv' to AST representation.
+Storing AST representation for module `$abstract\cascade_counter_assert'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\cascade_counter_assert'.
+Generating RTLIL representation for module `\cascade_counter_assert'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Parameter \N2 = 3
+Parameter \N1 = 4
+Parameter \N0 = 5
+Parameter \W2 = 2
+Parameter \W1 = 2
+Parameter \W0 = 3
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\cascade_counter'.
+Parameter \N2 = 3
+Parameter \N1 = 4
+Parameter \N0 = 5
+Parameter \W2 = 2
+Parameter \W1 = 2
+Parameter \W0 = 3
+Generating RTLIL representation for module `$paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter'.
+
+4.2.3. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter
+Parameter \N = 3
+Parameter \WIDTH = 2
+
+4.2.4. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 3
+Parameter \WIDTH = 2
+Generating RTLIL representation for module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Parameter \N = 4
+Parameter \WIDTH = 2
+
+4.2.5. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 4
+Parameter \WIDTH = 2
+Generating RTLIL representation for module `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter'.
+Parameter \N = 5
+Parameter \WIDTH = 3
+
+4.2.6. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 5
+Parameter \WIDTH = 3
+Generating RTLIL representation for module `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter'.
+
+4.2.7. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter
+Used module:         $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+Used module:         $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter
+Used module:         $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter
+
+4.2.8. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter
+Used module:         $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+Used module:         $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter
+Used module:         $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter
+Removing unused module `$abstract\cascade_counter_assert'.
+Removing unused module `$abstract\cascade_counter'.
+Removing unused module `$abstract\mod_n_counter'.
+Removed 3 unused modules.
+Module cascade_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$143 in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$140 in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$138 in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$135 in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$133 in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$130 in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Removed a total of 0 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 36 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$124'.
+  Set init value: $formal$cascade_counter_assert.sv:76$27_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$122'.
+  Set init value: $formal$cascade_counter_assert.sv:75$26_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$120'.
+  Set init value: $formal$cascade_counter_assert.sv:74$25_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$118'.
+  Set init value: $formal$cascade_counter_assert.sv:73$24_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$116'.
+  Set init value: $formal$cascade_counter_assert.sv:72$23_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$114'.
+  Set init value: $formal$cascade_counter_assert.sv:62$22_EN = 1'0
+Found init rule in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$112'.
+  Set init value: $formal$cascade_counter_assert.sv:59$21_EN = 1'0
+Found init rule in `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$144'.
+  Set init value: \count = 3'000
+Found init rule in `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$139'.
+  Set init value: \count = 2'00
+Found init rule in `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$134'.
+  Set init value: \count = 2'00
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~14 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$124'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$122'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$120'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$118'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$116'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$114'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$112'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$109'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$106'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$103'.
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+     1/10: $0$formal$cascade_counter_assert.sv:72$23_EN[0:0]$65
+     2/10: $0$formal$cascade_counter_assert.sv:72$23_CHECK[0:0]$64
+     3/10: $0$formal$cascade_counter_assert.sv:73$24_EN[0:0]$67
+     4/10: $0$formal$cascade_counter_assert.sv:73$24_CHECK[0:0]$66
+     5/10: $0$formal$cascade_counter_assert.sv:74$25_EN[0:0]$69
+     6/10: $0$formal$cascade_counter_assert.sv:74$25_CHECK[0:0]$68
+     7/10: $0$formal$cascade_counter_assert.sv:75$26_EN[0:0]$71
+     8/10: $0$formal$cascade_counter_assert.sv:75$26_CHECK[0:0]$70
+     9/10: $0$formal$cascade_counter_assert.sv:76$27_EN[0:0]$73
+    10/10: $0$formal$cascade_counter_assert.sv:76$27_CHECK[0:0]$72
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+     1/2: $0$formal$cascade_counter_assert.sv:62$22_EN[0:0]$47
+     2/2: $0$formal$cascade_counter_assert.sv:62$22_CHECK[0:0]$46
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+     1/2: $0$formal$cascade_counter_assert.sv:59$21_EN[0:0]$40
+     2/2: $0$formal$cascade_counter_assert.sv:59$21_CHECK[0:0]$39
+Creating decoders for process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:53$28'.
+Creating decoders for process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$144'.
+Creating decoders for process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:25$143'.
+     1/1: $0\count[2:0]
+Creating decoders for process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$140'.
+     1/1: $1\next_count[2:0]
+Creating decoders for process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$139'.
+Creating decoders for process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:25$138'.
+     1/1: $0\count[1:0]
+Creating decoders for process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$135'.
+     1/1: $1\next_count[1:0]
+Creating decoders for process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$134'.
+Creating decoders for process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:25$133'.
+     1/1: $0\count[1:0]
+Creating decoders for process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$130'.
+     1/1: $1\next_count[1:0]
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:58$19_CHECK' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$109'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:58$19_EN' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$109'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:50$16_CHECK' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$106'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:50$16_EN' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$106'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:49$14_CHECK' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$103'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:49$14_EN' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:0$103'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:53$18_CHECK' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:53$28'.
+No latch inferred for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:53$18_EN' from process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:53$28'.
+No latch inferred for signal `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.\next_count' from process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$140'.
+No latch inferred for signal `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.\next_count' from process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$135'.
+No latch inferred for signal `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.\next_count' from process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$130'.
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\cascade_counter_assert.\wrap0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$205' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.\wrap1' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$206' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.\wrap2' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$207' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:67$5$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$208' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:68$6$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$209' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:69$7$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$210' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:71$8$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$211' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:72$9$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$212' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:73$10$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$213' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:74$11$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$214' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:75$12$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$215' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:76$13$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$216' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:72$23_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$217' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:72$23_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$218' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:73$24_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$219' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:73$24_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$220' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:74$25_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$221' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:74$25_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$222' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:75$26_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$223' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:75$26_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$224' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:76$27_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$225' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:76$27_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+  created $dff cell `$procdff$226' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:62$3$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+  created $dff cell `$procdff$227' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:62$4$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+  created $dff cell `$procdff$228' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:62$22_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+  created $dff cell `$procdff$229' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:62$22_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+  created $dff cell `$procdff$230' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$past$cascade_counter_assert.sv:59$2$0' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+  created $dff cell `$procdff$231' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:59$21_CHECK' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+  created $dff cell `$procdff$232' with positive edge clock.
+Creating register for signal `\cascade_counter_assert.$formal$cascade_counter_assert.sv:59$21_EN' using process `\cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+  created $dff cell `$procdff$233' with positive edge clock.
+Creating register for signal `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.\count' using process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:25$143'.
+  created $dff cell `$procdff$234' with positive edge clock.
+Creating register for signal `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.\count' using process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:25$138'.
+  created $dff cell `$procdff$235' with positive edge clock.
+Creating register for signal `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.\count' using process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:25$133'.
+  created $dff cell `$procdff$236' with positive edge clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$124'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$122'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$120'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$118'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$116'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$114'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$112'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$109'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$106'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:0$103'.
+Found and cleaned up 3 empty switches in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:66$54'.
+Found and cleaned up 1 empty switch in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:62$43'.
+Found and cleaned up 1 empty switch in `\cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:59$37'.
+Removing empty process `cascade_counter_assert.$proc$cascade_counter_assert.sv:53$28'.
+Removing empty process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$144'.
+Found and cleaned up 2 empty switches in `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:25$143'.
+Removing empty process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:25$143'.
+Found and cleaned up 1 empty switch in `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$140'.
+Removing empty process `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.$proc$mod_n_counter.sv:0$140'.
+Removing empty process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$139'.
+Found and cleaned up 2 empty switches in `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:25$138'.
+Removing empty process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:25$138'.
+Found and cleaned up 1 empty switch in `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$135'.
+Removing empty process `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.$proc$mod_n_counter.sv:0$135'.
+Removing empty process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$134'.
+Found and cleaned up 2 empty switches in `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:25$133'.
+Removing empty process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:25$133'.
+Found and cleaned up 1 empty switch in `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$130'.
+Removing empty process `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.$proc$mod_n_counter.sv:0$130'.
+Cleaned up 14 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module cascade_counter_assert.
+<suppressed ~4 debug messages>
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+
+4.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module cascade_counter_assert.
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+Finding unused cells or wires in module \cascade_counter_assert..
+Finding unused cells or wires in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+Finding unused cells or wires in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Removed 3 unused cells and 101 unused wires.
+<suppressed ~11 debug messages>
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter...
+Checking module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter...
+Checking module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter...
+Checking module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter...
+Checking module cascade_counter_assert...
+Found and reported 0 problems.
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Optimizing module cascade_counter_assert.
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter'.
+Finding identical cells in module `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter'.
+Finding identical cells in module `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter'.
+Finding identical cells in module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Finding identical cells in module `\cascade_counter_assert'.
+<suppressed ~20 debug messages>
+Removed a total of 7 cells.
+
+4.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \cascade_counter_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+4.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+  Optimizing cells in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+  Optimizing cells in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+  Optimizing cells in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+  Optimizing cells in module \cascade_counter_assert.
+Performed a total of 0 changes.
+
+4.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter'.
+Finding identical cells in module `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter'.
+Finding identical cells in module `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter'.
+Finding identical cells in module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Finding identical cells in module `\cascade_counter_assert'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+4.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+Finding unused cells or wires in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+Finding unused cells or wires in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module \cascade_counter_assert..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~1 debug messages>
+
+4.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Optimizing module cascade_counter_assert.
+
+4.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \cascade_counter_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+4.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+  Optimizing cells in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+  Optimizing cells in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+  Optimizing cells in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+  Optimizing cells in module \cascade_counter_assert.
+Performed a total of 0 changes.
+
+4.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter'.
+Finding identical cells in module `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter'.
+Finding identical cells in module `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter'.
+Finding identical cells in module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Finding identical cells in module `\cascade_counter_assert'.
+Removed a total of 0 cells.
+
+4.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+Finding unused cells or wires in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+Finding unused cells or wires in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module \cascade_counter_assert..
+
+4.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Optimizing module cascade_counter_assert.
+
+4.7.14. Finished OPT passes. (There is nothing left to do.)
+
+4.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 bits (of 32) from port B of cell cascade_counter_assert.$lt$cascade_counter_assert.sv:53$31 ($lt).
+Removed top 29 bits (of 32) from port B of cell cascade_counter_assert.$lt$cascade_counter_assert.sv:53$32 ($lt).
+Removed top 30 bits (of 32) from port B of cell cascade_counter_assert.$lt$cascade_counter_assert.sv:53$34 ($lt).
+Removed top 31 bits (of 32) from port B of cell cascade_counter_assert.$add$cascade_counter_assert.sv:72$85 ($add).
+Removed top 28 bits (of 32) from port Y of cell cascade_counter_assert.$add$cascade_counter_assert.sv:72$85 ($add).
+Removed top 28 bits (of 32) from port B of cell cascade_counter_assert.$eq$cascade_counter_assert.sv:72$86 ($eq).
+Removed top 31 bits (of 32) from port B of cell cascade_counter_assert.$add$cascade_counter_assert.sv:74$90 ($add).
+Removed top 29 bits (of 32) from port Y of cell cascade_counter_assert.$add$cascade_counter_assert.sv:74$90 ($add).
+Removed top 29 bits (of 32) from port B of cell cascade_counter_assert.$eq$cascade_counter_assert.sv:74$91 ($eq).
+Removed top 31 bits (of 32) from port B of cell cascade_counter_assert.$add$cascade_counter_assert.sv:76$95 ($add).
+Removed top 29 bits (of 32) from port Y of cell cascade_counter_assert.$add$cascade_counter_assert.sv:76$95 ($add).
+Removed top 29 bits (of 32) from port B of cell cascade_counter_assert.$eq$cascade_counter_assert.sv:76$96 ($eq).
+Removed top 28 bits (of 32) from wire cascade_counter_assert.$add$cascade_counter_assert.sv:72$85_Y.
+Removed top 29 bits (of 32) from wire cascade_counter_assert.$add$cascade_counter_assert.sv:74$90_Y.
+Removed top 29 bits (of 32) from wire cascade_counter_assert.$add$cascade_counter_assert.sv:76$95_Y.
+
+4.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+Finding unused cells or wires in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+Finding unused cells or wires in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module \cascade_counter_assert..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.11. Executing OPT pass (performing simple optimizations).
+
+4.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
+Optimizing module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter.
+Optimizing module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Optimizing module cascade_counter_assert.
+
+4.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter'.
+Finding identical cells in module `$paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter'.
+Finding identical cells in module `$paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter'.
+Finding identical cells in module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Finding identical cells in module `\cascade_counter_assert'.
+Removed a total of 0 cells.
+
+4.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter..
+Finding unused cells or wires in module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter..
+Finding unused cells or wires in module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module \cascade_counter_assert..
+
+4.11.4. Finished fast OPT passes.
+
+4.12. Printing statistics.
+
+=== $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             14
+   Number of public wires:           8
+   Number of public wire bits:      12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $eq                             2
+     $logic_and                      2
+     $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter      1
+     $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter      1
+     $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter      1
+
+=== $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             14
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             19
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             14
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== cascade_counter_assert ===
+
+   Number of wires:                 85
+   Number of wire bits:            118
+   Number of public wires:           9
+   Number of public wire bits:      19
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 89
+     $add                            3
+     $assert                        10
+     $dff                           24
+     $eq                             9
+     $initstate                      1
+     $logic_and                     10
+     $logic_not                      7
+     $logic_or                       5
+     $lt                             3
+     $mux                           16
+     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter      1
+
+=== design hierarchy ===
+
+   cascade_counter_assert            1
+     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter      1
+       $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter      1
+       $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter      1
+       $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter      1
+
+   Number of wires:                122
+   Number of wire bits:            179
+   Number of public wires:          32
+   Number of public wire bits:      54
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                110
+     $add                            6
+     $assert                        10
+     $dff                           27
+     $eq                            11
+     $ge                             3
+     $initstate                      1
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       5
+     $lt                             3
+     $mux                           25
+
+4.13. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter...
+Checking module $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter...
+Checking module $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter...
+Checking module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter...
+Checking module cascade_counter_assert...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter
+Used module:         $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter
+Used module:         $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter
+Used module:         $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+
+5.2. Analyzing design hierarchy..
+Top module:  \cascade_counter_assert
+Used module:     $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter
+Used module:         $paramod$386a42ce5e2e6f96f512d6f54d995bd57f2014c9\mod_n_counter
+Used module:         $paramod$35ba72ac41796ba4ff67cf58f17c71709e18cffa\mod_n_counter
+Used module:         $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+Removed 0 unused modules.
+Module cascade_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 6ae925d9f9, CPU: user 0.07s system 0.02s, MEM: 14.63 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 23% 6x opt_expr (0 sec), 19% 4x opt_merge (0 sec), ...

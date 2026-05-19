@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779161267" />
+    <testcase name="test_arming_latch" classname="tb_arming_latch" file="/workspace/tests/cocotb/tb_arming_latch.py" lineno="12" time="0.002846956253051758" sim_time_ns="261.0" ratio_time="91676.856544678" />
+  </testsuite>
+</testsuites>

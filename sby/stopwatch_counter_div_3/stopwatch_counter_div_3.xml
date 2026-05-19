@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-18T04:05:57" hostname="b7d85176865a" package="stopwatch_counter" id="0" name="div_3" tests="11" errors="0" failures="0" time="3" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="div_3" name="build execution" time="0">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:38.10-38.44" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:38.10-38.44" id="$assert$stopwatch_counter_assert.sv:38$265">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:43.14-43.75" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:43.14-43.75" id="$assert$stopwatch_counter_assert.sv:43$266">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:63.14-63.43" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:63.14-63.43" id="$assert$stopwatch_counter_assert.sv:63$267">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:55.63-55.98" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:55.63-55.98" id="a_hold">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:49.11-49.42" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:49.11-49.42" id="a_init_zero">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:89.7-89.44" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:89.7-89.44" id="a_max_tick">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:91.9-91.46" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:91.9-91.46" id="a_min_tick">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:83.9-83.57" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:83.9-83.57" id="a_non_dec_c">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:85.9-85.57" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:85.9-85.57" id="a_non_dec_m">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:84.9-84.57" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:84.9-84.57" id="a_non_dec_s">
+</testcase>
+<testcase classname="div_3" name="Property ASSERT in stopwatch_counter_assert at stopwatch_counter_assert.sv:52.51-52.78" time="0" type="ASSERT" location="stopwatch_counter_assert.sv:52.51-52.78" id="a_reset">
+</testcase>
+<system-out>SBY  4:05:54 [sby/stopwatch_counter_div_3] Removing directory '/workspace/sby/stopwatch_counter_div_3'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] Copy '/workspace/rtl/stopwatch_counter.sv' to '/workspace/sby/stopwatch_counter_div_3/src/stopwatch_counter.sv'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] Copy '/workspace/rtl/cascade_counter.sv' to '/workspace/sby/stopwatch_counter_div_3/src/cascade_counter.sv'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] Copy '/workspace/rtl/mod_n_counter.sv' to '/workspace/sby/stopwatch_counter_div_3/src/mod_n_counter.sv'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] Copy '/workspace/rtl/restartable_rate_generator.sv' to '/workspace/sby/stopwatch_counter_div_3/src/restartable_rate_generator.sv'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] Copy '/workspace/sby/stopwatch_counter_assert.sv' to '/workspace/sby/stopwatch_counter_div_3/src/stopwatch_counter_assert.sv'.
+SBY  4:05:55 [sby/stopwatch_counter_div_3] engine_0: smtbmc z3
+SBY  4:05:55 [sby/stopwatch_counter_div_3] base: starting process &quot;cd sby/stopwatch_counter_div_3/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  4:05:55 [sby/stopwatch_counter_div_3] base: finished (returncode=0)
+SBY  4:05:55 [sby/stopwatch_counter_div_3] prep: starting process &quot;cd sby/stopwatch_counter_div_3/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  4:05:56 [sby/stopwatch_counter_div_3] prep: finished (returncode=0)
+SBY  4:05:56 [sby/stopwatch_counter_div_3] smt2: starting process &quot;cd sby/stopwatch_counter_div_3/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  4:05:56 [sby/stopwatch_counter_div_3] smt2: finished (returncode=0)
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: starting process &quot;cd sby/stopwatch_counter_div_3; yosys-smtbmc -s z3 --presat --noprogress -t 11  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: starting process &quot;cd sby/stopwatch_counter_div_3; yosys-smtbmc -s z3 --presat -i --noprogress -t 11  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 6..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: ##   0:00:00  Status: passed
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: finished (returncode=0)
+SBY  4:05:56 [sby/stopwatch_counter_div_3] engine_0.induction: Status returned by engine for induction: pass
+SBY  4:05:57 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY  4:05:57 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY  4:05:57 [sby/stopwatch_counter_div_3] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  4:05:57 [sby/stopwatch_counter_div_3] engine_0.basecase: finished (returncode=0)
+SBY  4:05:57 [sby/stopwatch_counter_div_3] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: engine_0 did not produce any traces
+SBY  4:05:57 [sby/stopwatch_counter_div_3] summary: successful proof by k-induction.
+SBY  4:05:57 [sby/stopwatch_counter_div_3] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

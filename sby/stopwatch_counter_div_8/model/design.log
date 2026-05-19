@@ -1,0 +1,850 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: mod_n_counter.sv
+Parsing formal SystemVerilog input from `mod_n_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\mod_n_counter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: cascade_counter.sv
+Parsing formal SystemVerilog input from `cascade_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\cascade_counter'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: restartable_rate_generator.sv
+Parsing formal SystemVerilog input from `restartable_rate_generator.sv' to AST representation.
+Storing AST representation for module `$abstract\restartable_rate_generator'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: stopwatch_counter.sv
+Parsing formal SystemVerilog input from `stopwatch_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\stopwatch_counter'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: stopwatch_counter_assert.sv
+Parsing formal SystemVerilog input from `stopwatch_counter_assert.sv' to AST representation.
+Storing AST representation for module `$abstract\stopwatch_counter_assert'.
+Successfully finished Verilog frontend.
+Parameter \CYCLES_PER_SECOND = 800
+
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\stopwatch_counter_assert'.
+Parameter \CYCLES_PER_SECOND = 800
+Generating RTLIL representation for module `$paramod\stopwatch_counter_assert\CYCLES_PER_SECOND=32'00000000000000000000001100100000'.
+
+7. Executing PREP pass.
+
+7.1. Executing HIERARCHY pass (managing design hierarchy).
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\stopwatch_counter_assert'.
+Generating RTLIL representation for module `\stopwatch_counter_assert'.
+
+7.2.1. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Parameter \CYCLES_PER_SECOND = 800
+
+7.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\stopwatch_counter'.
+Parameter \CYCLES_PER_SECOND = 800
+Generating RTLIL representation for module `$paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000'.
+
+7.2.3. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Parameter \N2 = 100
+Parameter \N1 = 60
+Parameter \N0 = 100
+Parameter \W2 = 7
+Parameter \W1 = 6
+Parameter \W0 = 7
+
+7.2.4. Executing AST frontend in derive mode using pre-parsed AST for module `\cascade_counter'.
+Parameter \N2 = 100
+Parameter \N1 = 60
+Parameter \N0 = 100
+Parameter \W2 = 7
+Parameter \W1 = 6
+Parameter \W0 = 7
+Generating RTLIL representation for module `$paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter'.
+Parameter \CYCLE_COUNT = 8
+
+7.2.5. Executing AST frontend in derive mode using pre-parsed AST for module `\restartable_rate_generator'.
+Parameter \CYCLE_COUNT = 8
+Generating RTLIL representation for module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000'.
+
+7.2.6. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000
+Parameter \N = 8
+Parameter \WIDTH = 3
+
+7.2.7. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 8
+Parameter \WIDTH = 3
+Generating RTLIL representation for module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Parameter \N = 100
+Parameter \WIDTH = 7
+
+7.2.8. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 100
+Parameter \WIDTH = 7
+Generating RTLIL representation for module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+Parameter \N = 60
+Parameter \WIDTH = 6
+
+7.2.9. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 60
+Parameter \WIDTH = 6
+Generating RTLIL representation for module `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter'.
+Parameter \N = 100
+Parameter \WIDTH = 7
+Found cached RTLIL representation for module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+
+7.2.10. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000
+Used module:             $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+
+7.2.11. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000
+Used module:             $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Removing unused module `$abstract\stopwatch_counter_assert'.
+Removing unused module `$abstract\stopwatch_counter'.
+Removing unused module `$abstract\restartable_rate_generator'.
+Removing unused module `$abstract\cascade_counter'.
+Removing unused module `$abstract\mod_n_counter'.
+Removed 5 unused modules.
+Module stopwatch_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7.3. Executing PROC pass (convert processes to netlists).
+
+7.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:0$300'.
+Cleaned up 1 empty switch.
+
+7.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$stopwatch_counter_assert.sv:66$203 in module stopwatch_counter_assert.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$316 in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$313 in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$311 in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$308 in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$306 in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$303 in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Removed a total of 0 dead cases.
+
+7.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 48 assignments to connections.
+
+7.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$287'.
+  Set init value: $formal$stopwatch_counter_assert.sv:91$172_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$285'.
+  Set init value: $formal$stopwatch_counter_assert.sv:89$171_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$283'.
+  Set init value: $formal$stopwatch_counter_assert.sv:85$170_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$281'.
+  Set init value: $formal$stopwatch_counter_assert.sv:84$169_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$279'.
+  Set init value: $formal$stopwatch_counter_assert.sv:83$168_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$277'.
+  Set init value: $formal$stopwatch_counter_assert.sv:55$166_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$275'.
+  Set init value: $formal$stopwatch_counter_assert.sv:52$165_EN = 1'0
+Found init rule in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:62$274'.
+  Set init value: \duration = 0
+Found init rule in `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$317'.
+  Set init value: \count = 6'000000
+Found init rule in `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$312'.
+  Set init value: \count = 7'0000000
+Found init rule in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$307'.
+  Set init value: \count = 3'000
+
+7.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+7.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~15 debug messages>
+
+7.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$287'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$285'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$283'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$281'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$279'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$277'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$275'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:62$274'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$271'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$268'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+     1/11: $0$formal$stopwatch_counter_assert.sv:83$168_EN[0:0]$216
+     2/11: $0$formal$stopwatch_counter_assert.sv:83$168_CHECK[0:0]$215
+     3/11: $0$formal$stopwatch_counter_assert.sv:84$169_EN[0:0]$218
+     4/11: $0$formal$stopwatch_counter_assert.sv:84$169_CHECK[0:0]$217
+     5/11: $0$formal$stopwatch_counter_assert.sv:85$170_EN[0:0]$220
+     6/11: $0$formal$stopwatch_counter_assert.sv:85$170_CHECK[0:0]$219
+     7/11: $0$formal$stopwatch_counter_assert.sv:89$171_EN[0:0]$222
+     8/11: $0$formal$stopwatch_counter_assert.sv:89$171_CHECK[0:0]$221
+     9/11: $0$formal$stopwatch_counter_assert.sv:91$172_EN[0:0]$224
+    10/11: $0$formal$stopwatch_counter_assert.sv:91$172_CHECK[0:0]$223
+    11/11: $0\duration[31:0]
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:63$199'.
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+     1/2: $0$formal$stopwatch_counter_assert.sv:55$166_EN[0:0]$192
+     2/2: $0$formal$stopwatch_counter_assert.sv:55$166_CHECK[0:0]$191
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+     1/2: $0$formal$stopwatch_counter_assert.sv:52$165_EN[0:0]$185
+     2/2: $0$formal$stopwatch_counter_assert.sv:52$165_CHECK[0:0]$184
+Creating decoders for process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:43$173'.
+Creating decoders for process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$317'.
+Creating decoders for process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:25$316'.
+     1/1: $0\count[5:0]
+Creating decoders for process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$313'.
+     1/1: $1\next_count[5:0]
+Creating decoders for process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$312'.
+Creating decoders for process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:25$311'.
+     1/1: $0\count[6:0]
+Creating decoders for process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$308'.
+     1/1: $1\next_count[6:0]
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$307'.
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$306'.
+     1/1: $0\count[2:0]
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$303'.
+     1/1: $1\next_count[2:0]
+Creating decoders for process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:0$300'.
+Creating decoders for process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:30$299'.
+
+7.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:49$163_CHECK' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$271'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:49$163_EN' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$271'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:38$160_CHECK' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$268'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:38$160_EN' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$268'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:63$167_CHECK' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:63$199'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:63$167_EN' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:63$199'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:43$162_CHECK' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:43$173'.
+No latch inferred for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:43$162_EN' from process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:43$173'.
+No latch inferred for signal `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.\next_count' from process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$313'.
+No latch inferred for signal `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.\next_count' from process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$308'.
+No latch inferred for signal `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.\next_count' from process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$303'.
+No latch inferred for signal `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.\tick' from process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:0$300'.
+
+7.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\stopwatch_counter_assert.\wrap_c' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$396' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\inc_c' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$397' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\hold_c' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$398' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\wrap_s' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$399' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\inc_s' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$400' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\hold_s' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$401' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\wrap_m' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$402' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\inc_m' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$403' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\hold_m' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$404' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.\duration' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$405' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:67$149$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$406' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:68$150$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$407' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:69$151$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$408' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:71$152$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$409' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:72$153$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$410' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:73$154$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$411' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:75$155$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$412' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:76$156$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$413' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:77$157$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$414' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:82$158$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$415' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:93$159$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$416' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:83$168_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$417' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:83$168_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$418' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:84$169_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$419' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:84$169_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$420' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:85$170_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$421' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:85$170_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$422' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:89$171_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$423' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:89$171_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$424' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:91$172_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$425' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:91$172_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+  created $dff cell `$procdff$426' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:55$147$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+  created $dff cell `$procdff$427' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:55$148$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+  created $dff cell `$procdff$428' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:55$166_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+  created $dff cell `$procdff$429' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:55$166_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+  created $dff cell `$procdff$430' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$past$stopwatch_counter_assert.sv:52$146$0' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+  created $dff cell `$procdff$431' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:52$165_CHECK' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+  created $dff cell `$procdff$432' with positive edge clock.
+Creating register for signal `\stopwatch_counter_assert.$formal$stopwatch_counter_assert.sv:52$165_EN' using process `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+  created $dff cell `$procdff$433' with positive edge clock.
+Creating register for signal `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.\count' using process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:25$316'.
+  created $dff cell `$procdff$434' with positive edge clock.
+Creating register for signal `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.\count' using process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:25$311'.
+  created $dff cell `$procdff$435' with positive edge clock.
+Creating register for signal `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.\count' using process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$306'.
+  created $dff cell `$procdff$436' with positive edge clock.
+Creating register for signal `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.\running_q' using process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:30$299'.
+  created $dff cell `$procdff$437' with positive edge clock.
+
+7.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+7.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$287'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$285'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$283'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$281'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$279'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$277'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$275'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:62$274'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$271'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:0$268'.
+Found and cleaned up 4 empty switches in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:66$203'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:63$199'.
+Found and cleaned up 1 empty switch in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:55$188'.
+Found and cleaned up 1 empty switch in `\stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:52$182'.
+Removing empty process `stopwatch_counter_assert.$proc$stopwatch_counter_assert.sv:43$173'.
+Removing empty process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$317'.
+Found and cleaned up 2 empty switches in `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:25$316'.
+Removing empty process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:25$316'.
+Found and cleaned up 1 empty switch in `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$313'.
+Removing empty process `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.$proc$mod_n_counter.sv:0$313'.
+Removing empty process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$312'.
+Found and cleaned up 2 empty switches in `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:25$311'.
+Removing empty process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:25$311'.
+Found and cleaned up 1 empty switch in `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$308'.
+Removing empty process `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.$proc$mod_n_counter.sv:0$308'.
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$307'.
+Found and cleaned up 2 empty switches in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$306'.
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$306'.
+Found and cleaned up 1 empty switch in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$303'.
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$303'.
+Removing empty process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:0$300'.
+Removing empty process `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.$proc$restartable_rate_generator.sv:30$299'.
+Cleaned up 15 empty switches.
+
+7.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+<suppressed ~21 debug messages>
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+
+7.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+
+7.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+Finding unused cells or wires in module \stopwatch_counter_assert..
+Finding unused cells or wires in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+Finding unused cells or wires in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+Removed 11 unused cells and 130 unused wires.
+<suppressed ~26 debug messages>
+
+7.6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter...
+Checking module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter...
+Checking module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter...
+Checking module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter...
+Checking module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000...
+Checking module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000...
+Checking module stopwatch_counter_assert...
+Found and reported 0 problems.
+
+7.7. Executing OPT pass (performing simple optimizations).
+
+7.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+
+7.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter'.
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter'.
+Finding identical cells in module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000'.
+Finding identical cells in module `$paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\stopwatch_counter_assert'.
+<suppressed ~24 debug messages>
+Removed a total of 9 cells.
+
+7.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \stopwatch_counter_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+7.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+  Optimizing cells in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+  Optimizing cells in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+  Optimizing cells in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+  Optimizing cells in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+  Optimizing cells in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+  Optimizing cells in module \stopwatch_counter_assert.
+Performed a total of 0 changes.
+
+7.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter'.
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter'.
+Finding identical cells in module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000'.
+Finding identical cells in module `$paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000'.
+Finding identical cells in module `\stopwatch_counter_assert'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+7.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+Finding unused cells or wires in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+Finding unused cells or wires in module \stopwatch_counter_assert..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~2 debug messages>
+
+7.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+
+7.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \stopwatch_counter_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+7.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+  Optimizing cells in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+  Optimizing cells in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+  Optimizing cells in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+  Optimizing cells in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+  Optimizing cells in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+  Optimizing cells in module \stopwatch_counter_assert.
+Performed a total of 0 changes.
+
+7.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter'.
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter'.
+Finding identical cells in module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000'.
+Finding identical cells in module `$paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000'.
+Finding identical cells in module `\stopwatch_counter_assert'.
+Removed a total of 0 cells.
+
+7.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+Finding unused cells or wires in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+Finding unused cells or wires in module \stopwatch_counter_assert..
+
+7.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+
+7.7.14. Finished OPT passes. (There is nothing left to do.)
+
+7.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 25 bits (of 32) from port B of cell stopwatch_counter_assert.$lt$stopwatch_counter_assert.sv:43$176 ($lt).
+Removed top 26 bits (of 32) from port B of cell stopwatch_counter_assert.$lt$stopwatch_counter_assert.sv:43$177 ($lt).
+Removed top 25 bits (of 32) from port B of cell stopwatch_counter_assert.$lt$stopwatch_counter_assert.sv:43$179 ($lt).
+Removed top 28 bits (of 32) from port B of cell stopwatch_counter_assert.$le$stopwatch_counter_assert.sv:63$202 ($le).
+Removed top 31 bits (of 32) from port B of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:68$227 ($add).
+Removed top 24 bits (of 32) from port Y of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:68$227 ($add).
+Removed top 24 bits (of 32) from port B of cell stopwatch_counter_assert.$eq$stopwatch_counter_assert.sv:68$228 ($eq).
+Removed top 31 bits (of 32) from port B of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:72$232 ($add).
+Removed top 25 bits (of 32) from port Y of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:72$232 ($add).
+Removed top 25 bits (of 32) from port B of cell stopwatch_counter_assert.$eq$stopwatch_counter_assert.sv:72$233 ($eq).
+Removed top 31 bits (of 32) from port B of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:76$237 ($add).
+Removed top 24 bits (of 32) from port Y of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:76$237 ($add).
+Removed top 24 bits (of 32) from port B of cell stopwatch_counter_assert.$eq$stopwatch_counter_assert.sv:76$238 ($eq).
+Removed top 29 bits (of 32) from port B of cell stopwatch_counter_assert.$le$stopwatch_counter_assert.sv:89$248 ($le).
+Removed top 29 bits (of 32) from port B of cell stopwatch_counter_assert.$ge$stopwatch_counter_assert.sv:91$250 ($ge).
+Removed top 29 bits (of 32) from port B of cell stopwatch_counter_assert.$gt$stopwatch_counter_assert.sv:93$251 ($gt).
+Removed top 31 bits (of 32) from port B of cell stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:93$252 ($add).
+Removed top 24 bits (of 32) from wire stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:68$227_Y.
+Removed top 25 bits (of 32) from wire stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:72$232_Y.
+Removed top 24 bits (of 32) from wire stopwatch_counter_assert.$add$stopwatch_counter_assert.sv:76$237_Y.
+
+7.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+Finding unused cells or wires in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+Finding unused cells or wires in module \stopwatch_counter_assert..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+7.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.11. Executing OPT pass (performing simple optimizations).
+
+7.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Optimizing module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000.
+Optimizing module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000.
+Optimizing module stopwatch_counter_assert.
+
+7.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter'.
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter'.
+Finding identical cells in module `$paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000'.
+Finding identical cells in module `$paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000'.
+Finding identical cells in module `\stopwatch_counter_assert'.
+Removed a total of 0 cells.
+
+7.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter..
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter..
+Finding unused cells or wires in module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000..
+Finding unused cells or wires in module \stopwatch_counter_assert..
+
+7.11.4. Finished fast OPT passes.
+
+7.12. Printing statistics.
+
+=== $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             27
+   Number of public wires:           8
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $eq                             2
+     $logic_and                      2
+     $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      1
+     $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      2
+
+=== $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             19
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             34
+   Number of public wires:           5
+   Number of public wire bits:      15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             39
+   Number of public wires:           5
+   Number of public wire bits:      17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                  7
+   Number of wire bits:              9
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $dff                            1
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+     $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+
+=== $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000 ===
+
+   Number of wires:                 11
+   Number of wire bits:             28
+   Number of public wires:           7
+   Number of public wire bits:      24
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $logic_and                      3
+     $logic_not                      1
+     $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter      1
+     $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000      1
+
+=== stopwatch_counter_assert ===
+
+   Number of wires:                103
+   Number of wire bits:            398
+   Number of public wires:          10
+   Number of public wire bits:      77
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                108
+     $add                            4
+     $assert                        11
+     $dff                           27
+     $eq                            10
+     $ge                             1
+     $gt                             1
+     $initstate                      1
+     $le                             2
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       6
+     $lt                             3
+     $mux                           22
+     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000      1
+
+=== design hierarchy ===
+
+   stopwatch_counter_assert          1
+     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000      1
+       $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter      1
+         $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      1
+         $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      2
+       $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000      1
+         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+
+   Number of wires:                167
+   Number of wire bits:            593
+   Number of public wires:          50
+   Number of public wire bits:     191
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                143
+     $add                            8
+     $assert                        11
+     $dff                           32
+     $eq                            13
+     $ge                             5
+     $gt                             1
+     $initstate                      1
+     $le                             2
+     $logic_and                     18
+     $logic_not                      9
+     $logic_or                       6
+     $lt                             3
+     $mux                           34
+
+7.13. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter...
+Checking module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter...
+Checking module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter...
+Checking module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter...
+Checking module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000...
+Checking module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000...
+Checking module stopwatch_counter_assert...
+Found and reported 0 problems.
+
+8. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000
+Used module:             $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+
+8.2. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001100100000
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001000
+Used module:             $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Removed 0 unused modules.
+Module stopwatch_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+9. Executing jny backend.
+
+10. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 3684611f74, CPU: user 0.10s system 0.01s, MEM: 14.94 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 18% 6x opt_expr (0 sec), 18% 5x opt_clean (0 sec), ...

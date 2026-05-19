@@ -1,0 +1,237 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111
+Used module:             $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+
+2.2. Analyzing design hierarchy..
+Top module:  \stopwatch_counter_assert
+Used module:     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111
+Used module:             $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter
+Used module:         $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter
+Used module:             $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter
+Used module:             $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter
+Removed 0 unused modules.
+Module stopwatch_counter_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== stopwatch_counter_assert ===
+
+   Number of wires:                115
+   Number of wire bits:            410
+   Number of public wires:          40
+   Number of public wire bits:     160
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                121
+     $add                            4
+     $anyinit                       19
+     $anyseq                        11
+     $assert                        11
+     $assume                         1
+     $eq                            10
+     $ff                             8
+     $ge                             1
+     $gt                             1
+     $initstate                      1
+     $le                             2
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       6
+     $lt                             3
+     $mux                           22
+     $not                            1
+     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100      1
+
+=== $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100 ===
+
+   Number of wires:                 11
+   Number of wire bits:             28
+   Number of public wires:           7
+   Number of public wire bits:      24
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $logic_and                      3
+     $logic_not                      1
+     $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter      1
+     $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111      1
+
+=== $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111 ===
+
+   Number of wires:                  8
+   Number of wire bits:             10
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $anyinit                        1
+     $assume                         1
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+     $not                            1
+     $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter      1
+
+=== $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             20
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             40
+   Number of public wires:           5
+   Number of public wire bits:      17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             35
+   Number of public wires:           5
+   Number of public wire bits:      15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             27
+   Number of public wires:           8
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $eq                             2
+     $logic_and                      2
+     $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      1
+     $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      2
+
+=== design hierarchy ===
+
+   stopwatch_counter_assert          1
+     $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100      1
+       $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter      1
+         $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter      1
+         $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter      2
+       $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111      1
+         $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter      1
+
+   Number of wires:                184
+   Number of wire bits:            610
+   Number of public wires:          80
+   Number of public wire bits:     274
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                166
+     $add                            8
+     $anyinit                       20
+     $anyseq                        11
+     $assert                        11
+     $assume                         6
+     $eq                            13
+     $ff                            12
+     $ge                             5
+     $gt                             1
+     $initstate                      1
+     $le                             2
+     $logic_and                     18
+     $logic_not                      9
+     $logic_or                       6
+     $lt                             3
+     $mux                           34
+     $not                            6
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$df69f7725a53ffbd2cd5f9073e7f01a6a9c3d5d4\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$90935d99c4e7ed5c5a2c79a183c1b0cd8031ffe9\cascade_counter.
+Creating SMT-LIBv2 representation of module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000111.
+Creating SMT-LIBv2 representation of module $paramod\stopwatch_counter\CYCLES_PER_SECOND=s32'00000000000000000000001010111100.
+Creating SMT-LIBv2 representation of module stopwatch_counter_assert.
+
+End of script. Logfile hash: 9eec6ea040, CPU: user 0.04s system 0.01s, MEM: 15.64 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 68% 2x write_smt2 (0 sec), 25% 2x read_rtlil (0 sec), ...

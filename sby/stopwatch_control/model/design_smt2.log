@@ -1,0 +1,127 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \stopwatch_control_assert
+Used module:     \stopwatch_control
+
+2.2. Analyzing design hierarchy..
+Top module:  \stopwatch_control_assert
+Used module:     \stopwatch_control
+Removed 0 unused modules.
+Module stopwatch_control_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== stopwatch_control_assert ===
+
+   Number of wires:                119
+   Number of wire bits:            120
+   Number of public wires:          45
+   Number of public wire bits:      46
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                130
+     $anyinit                       20
+     $anyseq                        16
+     $assert                        13
+     $assume                         3
+     $eq                             4
+     $ff                            12
+     $initstate                      1
+     $logic_and                     14
+     $logic_not                      9
+     $logic_or                       1
+     $mux                           30
+     $ne                             2
+     $not                            4
+     stopwatch_control               1
+
+=== stopwatch_control ===
+
+   Number of wires:                 20
+   Number of wire bits:             20
+   Number of public wires:          11
+   Number of public wire bits:      11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     $assume                         1
+     $ff                             3
+     $logic_and                      4
+     $logic_not                      4
+     $mux                            3
+     $not                            3
+
+=== design hierarchy ===
+
+   stopwatch_control_assert          1
+     stopwatch_control               1
+
+   Number of wires:                139
+   Number of wire bits:            140
+   Number of public wires:          56
+   Number of public wire bits:      57
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                147
+     $anyinit                       20
+     $anyseq                        16
+     $assert                        13
+     $assume                         4
+     $eq                             4
+     $ff                            15
+     $initstate                      1
+     $logic_and                     18
+     $logic_not                     13
+     $logic_or                       1
+     $mux                           33
+     $ne                             2
+     $not                            7
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module stopwatch_control.
+Creating SMT-LIBv2 representation of module stopwatch_control_assert.
+
+End of script. Logfile hash: 9b6f4d644f, CPU: user 0.01s system 0.01s, MEM: 14.60 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 45% 2x read_rtlil (0 sec), 42% 2x write_smt2 (0 sec), ...
