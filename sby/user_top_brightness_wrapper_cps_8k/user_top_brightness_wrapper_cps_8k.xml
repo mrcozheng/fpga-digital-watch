@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-20T05:24:28" hostname="13300959c13e" package="user_top_brightness_wrapper" id="0" name="cps_8k" tests="9" errors="0" failures="0" time="1" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="cps_8k" name="build execution" time="0">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:43.10-43.45" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:43.10-43.45" id="$assert$user_top_brightness_wrapper_assert.sv:43$99">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:47.20-47.56" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:47.20-47.56" id="a_blank_hours">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:48.20-48.57" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:48.20-48.57" id="a_blank_mins">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:49.20-49.57" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:49.20-49.57" id="a_blank_secs">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:56.49-56.82" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:56.49-56.82" id="a_full_hours">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:57.51-57.83" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:57.51-57.83" id="a_full_mins">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:58.51-58.83" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:58.51-58.83" id="a_full_secs">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:67.5-70.54" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:67.5-70.54" id="a_other">
+</testcase>
+<testcase classname="cps_8k" name="Property ASSERT in user_top_brightness_wrapper_assert at user_top_brightness_wrapper_assert.sv:63.15-63.62" time="0" type="ASSERT" location="user_top_brightness_wrapper_assert.sv:63.15-63.62" id="a_sw_passthrough">
+</testcase>
+<system-out>SBY  5:24:26 [sby/user_top_brightness_wrapper_cps_8k] Removing directory '/workspace/sby/user_top_brightness_wrapper_cps_8k'.
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] Copy '/workspace/rtl/mod_n_counter.sv' to '/workspace/sby/user_top_brightness_wrapper_cps_8k/src/mod_n_counter.sv'.
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] Copy '/workspace/rtl/user_top.sv' to '/workspace/sby/user_top_brightness_wrapper_cps_8k/src/user_top.sv'.
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] Copy '/workspace/rtl/user_top_brightness_wrapper.sv' to '/workspace/sby/user_top_brightness_wrapper_cps_8k/src/user_top_brightness_wrapper.sv'.
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] Copy '/workspace/sby/user_top_brightness_wrapper_assert.sv' to '/workspace/sby/user_top_brightness_wrapper_cps_8k/src/user_top_brightness_wrapper_assert.sv'.
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0: smtbmc z3
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] base: starting process &quot;cd sby/user_top_brightness_wrapper_cps_8k/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] base: finished (returncode=0)
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] prep: starting process &quot;cd sby/user_top_brightness_wrapper_cps_8k/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] prep: finished (returncode=0)
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] smt2: starting process &quot;cd sby/user_top_brightness_wrapper_cps_8k/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] smt2: finished (returncode=0)
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: starting process &quot;cd sby/user_top_brightness_wrapper_cps_8k; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: starting process &quot;cd sby/user_top_brightness_wrapper_cps_8k; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  5:24:27 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: finished (returncode=0)
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: ##   0:00:00  Status: passed
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: finished (returncode=0)
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] engine_0.induction: Status returned by engine for induction: pass
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: engine_0 did not produce any traces
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] summary: successful proof by k-induction.
+SBY  5:24:28 [sby/user_top_brightness_wrapper_cps_8k] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

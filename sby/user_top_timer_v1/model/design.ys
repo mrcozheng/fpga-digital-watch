@@ -1,0 +1,22 @@
+# running in sby/user_top_timer_v1/src/
+read -sv -formal editable_countdown.sv
+read -sv -formal restartable_rate_generator.sv
+read -sv -formal rising_edge_detector.sv
+read -sv -formal edit_mode_selector.sv
+read -sv -formal pwm_generator.sv
+read -sv -formal button_auto_repeat.sv
+read -sv -formal button_hold_detect.sv
+read -sv -formal button_hold_pulse.sv
+read -sv -formal mod_n_counter.sv
+read -sv -formal arming_latch.sv
+read -sv -formal up_down_counter_rst.sv
+
+read -sv -formal user_top_timer_v1.sv
+read -sv -formal user_top_timer_v1_assert.sv
+
+prep -top user_top_timer_v1_assert
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

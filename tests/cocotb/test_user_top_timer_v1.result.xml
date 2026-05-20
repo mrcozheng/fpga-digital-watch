@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779254716" />
+    <testcase name="test_timer" classname="tb_user_top_timer_v1" file="/workspace/tests/cocotb/tb_user_top_timer_v1.py" lineno="28" time="0.009196996688842773" sim_time_ns="1541.0" ratio_time="167554.697705768" />
+    <testcase name="test_countdown_delay_and_period" classname="tb_user_top_timer_v1" file="/workspace/tests/cocotb/tb_user_top_timer_v1.py" lineno="169" time="0.005318880081176758" sim_time_ns="831.0000000000002" ratio_time="156235.8969025954" />
+  </testsuite>
+</testsuites>

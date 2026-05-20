@@ -1,0 +1,8 @@
+# running in sby/user_top_brightness_wrapper_cps_24k/model/
+read_rtlil design_prep.il
+hierarchy -smtcheck
+delete */t:$print
+formalff -assume
+dffunmap
+stat
+write_smt2 -wires design_smt2.smt2

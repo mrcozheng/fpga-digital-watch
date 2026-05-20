@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779161283" />
-    <testcase name="test_mod_n_counter" classname="tb_mod_n_counter" file="/workspace/tests/cocotb/tb_mod_n_counter.py" lineno="12" time="0.0036170482635498047" sim_time_ns="311.0" ratio_time="85981.71142310988" />
+    <property name="random_seed" value="1779254695" />
+    <testcase name="test_mod_n_counter" classname="tb_mod_n_counter" file="/workspace/tests/cocotb/tb_mod_n_counter.py" lineno="12" time="0.003161907196044922" sim_time_ns="311.0" ratio_time="98358.3580153823" />
   </testsuite>
 </testsuites>

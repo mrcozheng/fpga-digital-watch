@@ -1,0 +1,243 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module user_top_timer_v1_assert.
+Found 0 SCCs in module rising_edge_detector.
+Found 0 SCCs in module arming_latch.
+Found 0 SCCs in module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010.
+Found 0 SCCs in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010.
+Found 0 SCCs in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001.
+Found 0 SCCs in module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Found 0 SCCs in module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Found 0 SCCs in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Found 0 SCCs in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101.
+Found 0 SCCs in module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter.
+Found 0 SCCs in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst.
+Found 0 SCCs in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown.
+Found 0 SCCs in module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter.
+Found 0 SCCs in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Found 0 SCCs in module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator.
+Found 0 SCCs in module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter.
+Found 0 SCCs in module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat.
+Found 0 SCCs in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst.
+Found 0 SCCs in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown.
+Found 0 SCCs in module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \user_top_timer_v1_assert..
+Finding unused cells or wires in module \rising_edge_detector..
+Finding unused cells or wires in module \arming_latch..
+Finding unused cells or wires in module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001..
+Finding unused cells or wires in module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101..
+Finding unused cells or wires in module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown..
+Finding unused cells or wires in module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator..
+Finding unused cells or wires in module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter..
+Finding unused cells or wires in module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown..
+Finding unused cells or wires in module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter..
+
+7. Executing FORMALFF pass.
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat..
+Finding unused cells or wires in module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter..
+Finding unused cells or wires in module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module \arming_latch..
+Finding unused cells or wires in module \rising_edge_detector..
+Finding unused cells or wires in module \user_top_timer_v1_assert..
+Removed 13 unused cells and 13 unused wires.
+<suppressed ~26 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter...
+Checking module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown...
+Checking module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst...
+Checking module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat...
+Checking module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter...
+Checking module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator...
+Checking module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter...
+Checking module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter...
+Checking module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown...
+Checking module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst...
+Checking module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter...
+Checking module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101...
+Checking module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010...
+Checking module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010...
+Checking module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010...
+Checking module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001...
+Checking module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010...
+Checking module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010...
+Checking module arming_latch...
+Checking module rising_edge_detector...
+Checking module user_top_timer_v1_assert...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter.
+Optimizing module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown.
+Optimizing module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst.
+Optimizing module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat.
+Optimizing module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter.
+Optimizing module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator.
+Optimizing module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Optimizing module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter.
+Optimizing module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown.
+Optimizing module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst.
+Optimizing module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter.
+Optimizing module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101.
+Optimizing module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Optimizing module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Optimizing module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001.
+Optimizing module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010.
+Optimizing module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010.
+Optimizing module arming_latch.
+Optimizing module rising_edge_detector.
+Optimizing module user_top_timer_v1_assert.
+<suppressed ~2 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter'.
+Finding identical cells in module `$paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown'.
+Finding identical cells in module `$paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst'.
+Finding identical cells in module `$paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat'.
+Finding identical cells in module `$paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter'.
+Finding identical cells in module `$paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator'.
+Finding identical cells in module `$paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter'.
+Finding identical cells in module `$paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter'.
+Finding identical cells in module `$paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown'.
+Finding identical cells in module `$paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst'.
+Finding identical cells in module `$paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter'.
+Finding identical cells in module `$paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101'.
+Finding identical cells in module `$paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010'.
+Finding identical cells in module `$paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010'.
+Finding identical cells in module `$paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001'.
+Finding identical cells in module `$paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010'.
+Finding identical cells in module `$paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010'.
+Finding identical cells in module `\arming_latch'.
+Finding identical cells in module `\rising_edge_detector'.
+Finding identical cells in module `\user_top_timer_v1_assert'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat..
+Finding unused cells or wires in module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter..
+Finding unused cells or wires in module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module \arming_latch..
+Finding unused cells or wires in module \rising_edge_detector..
+Finding unused cells or wires in module \user_top_timer_v1_assert..
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown..
+Finding unused cells or wires in module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat..
+Finding unused cells or wires in module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter..
+Finding unused cells or wires in module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator..
+Finding unused cells or wires in module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter..
+Finding unused cells or wires in module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown..
+Finding unused cells or wires in module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst..
+Finding unused cells or wires in module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101..
+Finding unused cells or wires in module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001..
+Finding unused cells or wires in module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010..
+Finding unused cells or wires in module \arming_latch..
+Finding unused cells or wires in module \rising_edge_detector..
+Finding unused cells or wires in module \user_top_timer_v1_assert..
+Removed 0 unused cells and 45 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: f0334b1768, CPU: user 0.09s system 0.01s, MEM: 14.79 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 23% 4x opt_clean (0 sec), 13% 1x formalff (0 sec), ...

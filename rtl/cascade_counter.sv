@@ -19,8 +19,8 @@ module cascade_counter #(
   logic en1;
   logic en2;
 
-  assign en1 = enable && (count0 == (N0 - 1));
-  assign en2 = en1 && (count1 == (N1 - 1));
+  assign en1 = enable && (count0 == W0'(N0 - 1));
+  assign en2 = en1 && (count1 == W1'(N1 - 1));
 
   // 2. Instantiate Stage 0 (Least Significant Counter)
   mod_n_counter #(

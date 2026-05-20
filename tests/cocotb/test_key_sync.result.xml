@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779161278" />
-    <testcase name="test_key_synchroniser" classname="tb_key_synchroniser" file="/workspace/tests/cocotb/tb_key_synchroniser.py" lineno="12" time="0.002755880355834961" sim_time_ns="321.0" ratio_time="116478.20607318972" />
+    <property name="random_seed" value="1779254691" />
+    <testcase name="test_key_synchroniser" classname="tb_key_synchroniser" file="/workspace/tests/cocotb/tb_key_synchroniser.py" lineno="12" time="0.002897500991821289" sim_time_ns="321.0" ratio_time="110785.12169834609" />
   </testsuite>
 </testsuites>

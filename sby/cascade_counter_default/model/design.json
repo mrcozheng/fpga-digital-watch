@@ -37,7 +37,7 @@
                   "name": "counter_2",
                   "attributes": {
                     "module_not_derived": "00000000000000000000000000000001",
-                    "src": "cascade_counter.sv:50.5-55.4"
+                    "src": "cascade_counter.sv:51.5-56.4"
                   },
                   "parameters": {
 
@@ -74,7 +74,7 @@
                   "name": "counter_1",
                   "attributes": {
                     "module_not_derived": "00000000000000000000000000000001",
-                    "src": "cascade_counter.sv:39.5-44.4"
+                    "src": "cascade_counter.sv:40.5-45.4"
                   },
                   "parameters": {
 
@@ -111,7 +111,7 @@
                   "name": "counter_0",
                   "attributes": {
                     "module_not_derived": "00000000000000000000000000000001",
-                    "src": "cascade_counter.sv:28.5-33.4"
+                    "src": "cascade_counter.sv:29.5-34.4"
                   },
                   "parameters": {
 
@@ -140,9 +140,9 @@
             ],
             "cells": [
                 {
-                  "name": "$logic_and$cascade_counter.sv:21$127",
+                  "name": "$logic_and$cascade_counter.sv:22$127",
                   "attributes": {
-                    "src": "cascade_counter.sv:21.16-21.46"
+                    "src": "cascade_counter.sv:22.16-22.49"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
@@ -153,9 +153,9 @@
                   }
                 },
                 {
-                  "name": "$logic_and$cascade_counter.sv:22$129",
+                  "name": "$logic_and$cascade_counter.sv:23$129",
                   "attributes": {
-                    "src": "cascade_counter.sv:22.16-22.43"
+                    "src": "cascade_counter.sv:23.16-23.46"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
@@ -188,9 +188,9 @@
             ],
             "cells": [
                 {
-                  "name": "$eq$cascade_counter.sv:21$126",
+                  "name": "$eq$cascade_counter.sv:22$126",
                   "attributes": {
-                    "src": "cascade_counter.sv:21.27-21.45"
+                    "src": "cascade_counter.sv:22.27-22.48"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
@@ -201,9 +201,9 @@
                   }
                 },
                 {
-                  "name": "$eq$cascade_counter.sv:22$128",
+                  "name": "$eq$cascade_counter.sv:23$128",
                   "attributes": {
-                    "src": "cascade_counter.sv:22.24-22.42"
+                    "src": "cascade_counter.sv:23.24-23.45"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
@@ -219,7 +219,7 @@
         "attributes": {
             "dynports": "00000000000000000000000000000001",
             "hdlname": "\\cascade_counter",
-            "src": "cascade_counter.sv:1.1-58.10"
+            "src": "cascade_counter.sv:2.1-59.10"
         }
       },
       {

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-19T05:31:49" hostname="13300959c13e" package="editable_countdown" id="0" name="max_59" tests="9" errors="0" failures="0" time="1" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="max_59" name="build execution" time="0">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:47.10-47.28" time="0" type="ASSERT" location="editable_countdown_assert.sv:47.10-47.28" id="$assert$editable_countdown_assert.sv:47$341">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:51.14-51.36" time="0" type="ASSERT" location="editable_countdown_assert.sv:51.14-51.36" id="$assert$editable_countdown_assert.sv:51$343">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:84.15-84.77" time="0" type="ASSERT" location="editable_countdown_assert.sv:84.15-84.77" id="a_borrow">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:57.51-57.80" time="0" type="ASSERT" location="editable_countdown_assert.sv:57.51-57.80" id="a_clear">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:78.29-78.61" time="0" type="ASSERT" location="editable_countdown_assert.sv:78.29-78.61" id="a_dec">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:66.7-66.46" time="0" type="ASSERT" location="editable_countdown_assert.sv:66.7-66.46" id="a_hold">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:77.29-77.59" time="0" type="ASSERT" location="editable_countdown_assert.sv:77.29-77.59" id="a_inc">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:54.11-54.39" time="0" type="ASSERT" location="editable_countdown_assert.sv:54.11-54.39" id="a_init">
+</testcase>
+<testcase classname="max_59" name="Property ASSERT in editable_countdown_assert at editable_countdown_assert.sv:79.30-79.63" time="0" type="ASSERT" location="editable_countdown_assert.sv:79.30-79.63" id="a_tick">
+</testcase>
+<system-out>SBY  5:31:48 [sby/editable_countdown_max_4] Removing directory '/workspace/sby/editable_countdown_max_4'.
+SBY  5:31:48 [sby/editable_countdown_max_15] Removing directory '/workspace/sby/editable_countdown_max_15'.
+SBY  5:31:48 [sby/editable_countdown_max_59] Removing directory '/workspace/sby/editable_countdown_max_59'.
+SBY  5:31:48 [sby/editable_countdown_max_59] Copy '/workspace/rtl/editable_countdown.sv' to '/workspace/sby/editable_countdown_max_59/src/editable_countdown.sv'.
+SBY  5:31:48 [sby/editable_countdown_max_59] Copy '/workspace/rtl/up_down_counter_rst.sv' to '/workspace/sby/editable_countdown_max_59/src/up_down_counter_rst.sv'.
+SBY  5:31:48 [sby/editable_countdown_max_59] Copy '/workspace/sby/editable_countdown_assert.sv' to '/workspace/sby/editable_countdown_max_59/src/editable_countdown_assert.sv'.
+SBY  5:31:48 [sby/editable_countdown_max_59] engine_0: smtbmc z3
+SBY  5:31:48 [sby/editable_countdown_max_59] base: starting process &quot;cd sby/editable_countdown_max_59/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  5:31:49 [sby/editable_countdown_max_59] base: editable_countdown.sv:16: Warning: Identifier `\counter_rst' is implicitly declared.
+SBY  5:31:49 [sby/editable_countdown_max_59] base: editable_countdown.sv:21: Warning: Identifier `\counter_en' is implicitly declared.
+SBY  5:31:49 [sby/editable_countdown_max_59] base: editable_countdown.sv:25: Warning: Identifier `\counter_up' is implicitly declared.
+SBY  5:31:49 [sby/editable_countdown_max_59] base: finished (returncode=0)
+SBY  5:31:49 [sby/editable_countdown_max_59] prep: starting process &quot;cd sby/editable_countdown_max_59/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  5:31:49 [sby/editable_countdown_max_59] prep: finished (returncode=0)
+SBY  5:31:49 [sby/editable_countdown_max_59] smt2: starting process &quot;cd sby/editable_countdown_max_59/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  5:31:49 [sby/editable_countdown_max_59] smt2: finished (returncode=0)
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: starting process &quot;cd sby/editable_countdown_max_59; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: starting process &quot;cd sby/editable_countdown_max_59; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: finished (returncode=0)
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: ##   0:00:00  Status: passed
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: finished (returncode=0)
+SBY  5:31:49 [sby/editable_countdown_max_59] engine_0.induction: Status returned by engine for induction: pass
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: engine_0 did not produce any traces
+SBY  5:31:49 [sby/editable_countdown_max_59] summary: successful proof by k-induction.
+SBY  5:31:49 [sby/editable_countdown_max_59] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

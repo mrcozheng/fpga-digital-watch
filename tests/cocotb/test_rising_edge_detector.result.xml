@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779161292" />
-    <testcase name="test_rising_edge_detector" classname="tb_rising_edge_detector" file="/workspace/tests/cocotb/tb_rising_edge_detector.py" lineno="18" time="0.0014519691467285156" sim_time_ns="91.0" ratio_time="62673.50804597701" />
+    <property name="random_seed" value="1779254704" />
+    <testcase name="test_rising_edge_detector" classname="tb_rising_edge_detector" file="/workspace/tests/cocotb/tb_rising_edge_detector.py" lineno="18" time="0.0012269020080566406" sim_time_ns="91.0" ratio_time="74170.55266226195" />
   </testsuite>
 </testsuites>

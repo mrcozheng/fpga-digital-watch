@@ -1,0 +1,163 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+
+2.2. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Removed 0 unused modules.
+Module user_top_brightness_wrapper_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== user_top_brightness_wrapper_assert ===
+
+   Number of wires:                 45
+   Number of wire bits:            121
+   Number of public wires:          18
+   Number of public wire bits:      67
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 44
+     $anyseq                         6
+     $assert                         9
+     $eq                             5
+     $initstate                      1
+     $logic_and                      5
+     $mux                           16
+     $not                            1
+     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+
+=== $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000 ===
+
+   Number of wires:                 25
+   Number of wire bits:             67
+   Number of public wires:          17
+   Number of public wire bits:      59
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 15
+     $anyseq                         1
+     $eq                             3
+     $logic_not                      2
+     $logic_or                       3
+     $lt                             3
+     $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+     $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+     $pmux                           1
+
+=== $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000 ===
+
+   Number of wires:                 11
+   Number of wire bits:             59
+   Number of public wires:          10
+   Number of public wire bits:      49
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $mux                            4
+     $not                            1
+
+=== $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             20
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== design hierarchy ===
+
+   user_top_brightness_wrapper_assert      1
+     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+       $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+       $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+
+   Number of wires:                 91
+   Number of wire bits:            267
+   Number of public wires:          50
+   Number of public wire bits:     184
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 69
+     $add                            1
+     $anyseq                         7
+     $assert                         9
+     $assume                         1
+     $eq                             8
+     $ff                             1
+     $ge                             1
+     $initstate                      1
+     $logic_and                      5
+     $logic_not                      2
+     $logic_or                       3
+     $lt                             3
+     $mux                           23
+     $not                            3
+     $pmux                           1
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Creating SMT-LIBv2 representation of module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Creating SMT-LIBv2 representation of module user_top_brightness_wrapper_assert.
+
+End of script. Logfile hash: 89b8963045, CPU: user 0.01s system 0.01s, MEM: 15.04 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 54% 2x write_smt2 (0 sec), 35% 2x read_rtlil (0 sec), ...

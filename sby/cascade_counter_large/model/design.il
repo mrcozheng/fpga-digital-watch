@@ -2,7 +2,7 @@
 autoidx 976
 attribute \dynports 1
 attribute \hdlname "\\cascade_counter"
-attribute \src "cascade_counter.sv:1.1-58.10"
+attribute \src "cascade_counter.sv:2.1-59.10"
 module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
   parameter \N2 60
   parameter \N1 60
@@ -10,28 +10,28 @@ module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
   parameter \W2 6
   parameter \W1 6
   parameter \W0 7
-  attribute \src "cascade_counter.sv:21.27-21.45"
-  wire $eq$cascade_counter.sv:21$876_Y
-  attribute \src "cascade_counter.sv:22.24-22.42"
-  wire $eq$cascade_counter.sv:22$878_Y
-  attribute \src "cascade_counter.sv:11.17-11.20"
-  wire input 1 \clk
-  attribute \src "cascade_counter.sv:16.27-16.33"
-  wire width 7 output 6 \count0
-  attribute \src "cascade_counter.sv:15.27-15.33"
-  wire width 6 output 5 \count1
-  attribute \src "cascade_counter.sv:14.27-14.33"
-  wire width 6 output 4 \count2
-  attribute \src "cascade_counter.sv:18.9-18.12"
-  wire \en1
-  attribute \src "cascade_counter.sv:19.9-19.12"
-  wire \en2
-  attribute \src "cascade_counter.sv:13.17-13.23"
-  wire input 3 \enable
+  attribute \src "cascade_counter.sv:22.27-22.48"
+  wire $eq$cascade_counter.sv:22$876_Y
+  attribute \src "cascade_counter.sv:23.24-23.45"
+  wire $eq$cascade_counter.sv:23$878_Y
   attribute \src "cascade_counter.sv:12.17-12.20"
+  wire input 1 \clk
+  attribute \src "cascade_counter.sv:17.27-17.33"
+  wire width 7 output 6 \count0
+  attribute \src "cascade_counter.sv:16.27-16.33"
+  wire width 6 output 5 \count1
+  attribute \src "cascade_counter.sv:15.27-15.33"
+  wire width 6 output 4 \count2
+  attribute \src "cascade_counter.sv:19.9-19.12"
+  wire \en1
+  attribute \src "cascade_counter.sv:20.9-20.12"
+  wire \en2
+  attribute \src "cascade_counter.sv:14.17-14.23"
+  wire input 3 \enable
+  attribute \src "cascade_counter.sv:13.17-13.20"
   wire input 2 \rst
-  attribute \src "cascade_counter.sv:21.27-21.45"
-  cell $eq $eq$cascade_counter.sv:21$876
+  attribute \src "cascade_counter.sv:22.27-22.48"
+  cell $eq $eq$cascade_counter.sv:22$876
     parameter \A_SIGNED 0
     parameter \A_WIDTH 7
     parameter \B_SIGNED 0
@@ -39,10 +39,10 @@ module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
     parameter \Y_WIDTH 1
     connect \A \count0
     connect \B 7'1100011
-    connect \Y $eq$cascade_counter.sv:21$876_Y
+    connect \Y $eq$cascade_counter.sv:22$876_Y
   end
-  attribute \src "cascade_counter.sv:22.24-22.42"
-  cell $eq $eq$cascade_counter.sv:22$878
+  attribute \src "cascade_counter.sv:23.24-23.45"
+  cell $eq $eq$cascade_counter.sv:23$878
     parameter \A_SIGNED 0
     parameter \A_WIDTH 6
     parameter \B_SIGNED 0
@@ -50,32 +50,32 @@ module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
     parameter \Y_WIDTH 1
     connect \A \count1
     connect \B 6'111011
-    connect \Y $eq$cascade_counter.sv:22$878_Y
+    connect \Y $eq$cascade_counter.sv:23$878_Y
   end
-  attribute \src "cascade_counter.sv:21.16-21.46"
-  cell $logic_and $logic_and$cascade_counter.sv:21$877
+  attribute \src "cascade_counter.sv:22.16-22.49"
+  cell $logic_and $logic_and$cascade_counter.sv:22$877
     parameter \A_SIGNED 0
     parameter \A_WIDTH 1
     parameter \B_SIGNED 0
     parameter \B_WIDTH 1
     parameter \Y_WIDTH 1
     connect \A \enable
-    connect \B $eq$cascade_counter.sv:21$876_Y
+    connect \B $eq$cascade_counter.sv:22$876_Y
     connect \Y \en1
   end
-  attribute \src "cascade_counter.sv:22.16-22.43"
-  cell $logic_and $logic_and$cascade_counter.sv:22$879
+  attribute \src "cascade_counter.sv:23.16-23.46"
+  cell $logic_and $logic_and$cascade_counter.sv:23$879
     parameter \A_SIGNED 0
     parameter \A_WIDTH 1
     parameter \B_SIGNED 0
     parameter \B_WIDTH 1
     parameter \Y_WIDTH 1
     connect \A \en1
-    connect \B $eq$cascade_counter.sv:22$878_Y
+    connect \B $eq$cascade_counter.sv:23$878_Y
     connect \Y \en2
   end
   attribute \module_not_derived 1
-  attribute \src "cascade_counter.sv:28.5-33.4"
+  attribute \src "cascade_counter.sv:29.5-34.4"
   cell $paramod$c80a019a5577ecb123ec53ddfc086f4779efa762\mod_n_counter \counter_0
     connect \clk \clk
     connect \count \count0
@@ -83,7 +83,7 @@ module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
     connect \rst \rst
   end
   attribute \module_not_derived 1
-  attribute \src "cascade_counter.sv:39.5-44.4"
+  attribute \src "cascade_counter.sv:40.5-45.4"
   cell $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter \counter_1
     connect \clk \clk
     connect \count \count1
@@ -91,7 +91,7 @@ module $paramod$b7baf54ba6adbfc5aa3f1d2637d97120119d5179\cascade_counter
     connect \rst \rst
   end
   attribute \module_not_derived 1
-  attribute \src "cascade_counter.sv:50.5-55.4"
+  attribute \src "cascade_counter.sv:51.5-56.4"
   cell $paramod$c58ff815939cfff82f4488a91ae72651ec5ea526\mod_n_counter \counter_2
     connect \clk \clk
     connect \count \count2

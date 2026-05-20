@@ -1,0 +1,1227 @@
+{
+  "$schema": "https://raw.githubusercontent.com/YosysHQ/yosys/master/misc/jny.schema.json",
+  "generator": "Yosys 0.33 (git sha1 2584903a060)",
+  "version": "0.0.1",
+  "invocation": "write_jny -no-connections ../model/design.json ",
+  "features": ["attributes", "properties"],
+  "modules": [
+      {
+        "name": "$paramod$a3f6acdc1572c2a9cbb253c9b45450ac853f0533\\mod_n_counter",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [5, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$123",
+                  "attributes": {
+                    "src": "mod_n_counter.sv:28.18-28.24|mod_n_counter.sv:28.14-30.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procmux$126",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "mod_n_counter.sv:26.9-26.12|mod_n_counter.sv:26.5-30.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procmux$129",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "mod_n_counter.sv:17.9-17.24|mod_n_counter.sv:17.5-21.8"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [5, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$160",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "mod_n_counter.sv:25.3-31.6"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$ge",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$ge$mod_n_counter.sv:17$119",
+                  "attributes": {
+                    "src": "mod_n_counter.sv:17.9-17.24"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000101",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$add",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [5, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$add$mod_n_counter.sv:20$120",
+                  "attributes": {
+                    "src": "mod_n_counter.sv:20.20-20.32"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "dynports": "00000000000000000000000000000001",
+            "hdlname": "\\mod_n_counter",
+            "src": "mod_n_counter.sv:2.1-32.10"
+        }
+      },
+      {
+        "name": "$paramod\\user_top\\CYCLES_PER_SECOND=s32'00000000000000000101110111000000",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [10, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$ternary$user_top.sv:36$114",
+                  "attributes": {
+                    "src": "user_top.sv:36.16-36.30"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000001010"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top.sv:42$115",
+                  "attributes": {
+                    "src": "user_top.sv:42.23-42.47"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top.sv:43$116",
+                  "attributes": {
+                    "src": "user_top.sv:43.25-43.50"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000110"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top.sv:44$117",
+                  "attributes": {
+                    "src": "user_top.sv:44.25-44.50"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [10, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$not$user_top.sv:36$113",
+                  "attributes": {
+                    "src": "user_top.sv:36.27-36.30"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000001010",
+                    "Y_WIDTH": "00000000000000000000000000001010"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "hdlname": "\\user_top",
+            "src": "user_top.sv:19.1-46.10"
+        }
+      },
+      {
+        "name": "$paramod\\user_top_brightness_wrapper\\CYCLES_PER_SECOND=s32'00000000000000000101110111000000",
+        "cell_sorts": [
+          {
+            "type": "$paramod$a3f6acdc1572c2a9cbb253c9b45450ac853f0533\\mod_n_counter",
+            "ports": [
+                {
+                  "name": "clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "count",
+                  "direction": "",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "enable",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rst",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "u_pwm_counter",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:57.5-62.4"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$132_CMP0",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:0.0-0.0|user_top_brightness_wrapper.sv:70.5-76.12"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$133_CMP0",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:0.0-0.0|user_top_brightness_wrapper.sv:70.5-76.12"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$134_CMP0",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:0.0-0.0|user_top_brightness_wrapper.sv:70.5-76.12"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$pmux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$131",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:0.0-0.0|user_top_brightness_wrapper.sv:70.5-76.12"
+                  },
+                  "parameters": {
+                    "S_WIDTH": "00000000000000000000000000000100",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$lt",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$lt$user_top_brightness_wrapper.sv:71$104",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:71.26-71.50"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$lt$user_top_brightness_wrapper.sv:72$105",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:72.26-72.50"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000011",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$lt$user_top_brightness_wrapper.sv:73$106",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:73.26-73.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000100",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_or",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_or$user_top_brightness_wrapper.sv:104$108",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:104.26-104.51"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_or$user_top_brightness_wrapper.sv:105$110",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:105.26-105.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_or$user_top_brightness_wrapper.sv:106$112",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:106.26-106.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$paramod\\user_top\\CYCLES_PER_SECOND=s32'00000000000000000101110111000000",
+            "ports": [
+                {
+                  "name": "blank_hours",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "blank_minutes",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "blank_seconds",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "button",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "hours_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "led",
+                  "direction": "",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "minutes_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "seconds_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "sw",
+                  "direction": "io",
+                  "range": [10, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "u_user_top",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:88.5-99.4"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_not$user_top_brightness_wrapper.sv:104$107",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper.sv:104.44-104.51"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$135_CMP0",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper.sv:0.0-0.0|user_top_brightness_wrapper.sv:70.5-76.12"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "dynports": "00000000000000000000000000000001",
+            "hdlname": "\\user_top_brightness_wrapper",
+            "src": "user_top_brightness_wrapper.sv:19.1-107.10"
+        }
+      },
+      {
+        "name": "user_top_brightness_wrapper_assert",
+        "cell_sorts": [
+          {
+            "type": "$paramod\\user_top_brightness_wrapper\\CYCLES_PER_SECOND=s32'00000000000000000101110111000000",
+            "ports": [
+                {
+                  "name": "blank_hours",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "blank_minutes",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "blank_seconds",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "button",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "hours_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "led",
+                  "direction": "",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "minutes_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "seconds_disp",
+                  "direction": "",
+                  "range": [7, 0]
+                },
+                {
+                  "name": "sw",
+                  "direction": "io",
+                  "range": [10, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "u_dut",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper_assert.sv:20.5-31.4"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$136",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:56.9-56.47|user_top_brightness_wrapper_assert.sv:56.5-56.83"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$138",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:56.9-56.47|user_top_brightness_wrapper_assert.sv:56.5-56.83"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$140",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:57.9-57.49|user_top_brightness_wrapper_assert.sv:57.5-57.84"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$142",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:57.9-57.49|user_top_brightness_wrapper_assert.sv:57.5-57.84"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$144",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:58.9-58.49|user_top_brightness_wrapper_assert.sv:58.5-58.84"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$146",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:58.9-58.49|user_top_brightness_wrapper_assert.sv:58.5-58.84"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$148",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:47.9-47.18|user_top_brightness_wrapper_assert.sv:47.5-47.57"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$150",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:47.9-47.18|user_top_brightness_wrapper_assert.sv:47.5-47.57"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$152",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:48.9-48.18|user_top_brightness_wrapper_assert.sv:48.5-48.58"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$154",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:48.9-48.18|user_top_brightness_wrapper_assert.sv:48.5-48.58"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$156",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:49.9-49.18|user_top_brightness_wrapper_assert.sv:49.5-49.58"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$158",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:49.9-49.18|user_top_brightness_wrapper_assert.sv:49.5-49.58"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top_brightness_wrapper_assert.sv:62$83",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:62.29-62.43"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000001010"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top_brightness_wrapper_assert.sv:68$92",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:68.14-68.52"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top_brightness_wrapper_assert.sv:69$94",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:69.11-69.52"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000110"
+                  }
+                },
+                {
+                  "name": "$ternary$user_top_brightness_wrapper_assert.sv:70$97",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:70.11-70.52"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [10, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [10, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$not$user_top_brightness_wrapper_assert.sv:62$82",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:62.40-62.43"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000001010",
+                    "Y_WIDTH": "00000000000000000000000000001010"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_and",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_and$user_top_brightness_wrapper_assert.sv:56$77",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:56.9-56.47"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$user_top_brightness_wrapper_assert.sv:57$79",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:57.9-57.49"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$user_top_brightness_wrapper_assert.sv:58$81",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:58.9-58.49"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$user_top_brightness_wrapper_assert.sv:68$95",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:68.13-69.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000111",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000111",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$user_top_brightness_wrapper_assert.sv:68$98",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:68.13-70.53"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000111",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$initstate",
+            "ports": [
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$initstate$53",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "user_top_brightness_wrapper_assert.sv:0.0-0.0"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$user_top_brightness_wrapper_assert.sv:56$76",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:56.24-56.47"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$user_top_brightness_wrapper_assert.sv:63$87",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:63.42-63.61"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000001010",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000001010",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$user_top_brightness_wrapper_assert.sv:68$91",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:68.14-68.37"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000111",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$user_top_brightness_wrapper_assert.sv:69$93",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:69.11-69.36"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000111",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$user_top_brightness_wrapper_assert.sv:70$96",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:70.11-70.36"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000111",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assert",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assert$user_top_brightness_wrapper_assert.sv:43$99",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:43.10-43.45"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_blank_hours",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:47.20-47.56"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_blank_mins",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:48.20-48.57"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_blank_secs",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:49.20-49.57"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_full_hours",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:56.49-56.82"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_full_mins",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:57.51-57.83"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_full_secs",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:58.51-58.83"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_other",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:67.5-70.54"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "a_sw_passthrough",
+                  "attributes": {
+                    "src": "user_top_brightness_wrapper_assert.sv:63.15-63.62"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "hdlname": "\\user_top_brightness_wrapper_assert",
+            "top": "00000000000000000000000000000001",
+            "src": "user_top_brightness_wrapper_assert.sv:3.1-72.10"
+        }
+      }
+  ]
+}

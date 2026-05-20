@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1779254713" />
+    <testcase name="test_pwm_period_and_duty" classname="tb_user_top_brightness_wrapper" file="/workspace/tests/cocotb/tb_user_top_brightness_wrapper.py" lineno="63" time="0.20612287521362305" sim_time_ns="39231.0" ratio_time="190328.22028773616" />
+  </testsuite>
+</testsuites>

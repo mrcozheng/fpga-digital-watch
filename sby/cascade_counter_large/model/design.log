@@ -637,6 +637,6 @@ Module cascade_counter_assert directly or indirectly contains formal properties 
 13. Executing RTLIL backend.
 Output filename: ../model/design.il
 
-End of script. Logfile hash: 22538ec955, CPU: user 0.11s system 0.02s, MEM: 14.64 MB peak
+End of script. Logfile hash: 22538ec955, CPU: user 0.14s system 0.02s, MEM: 14.64 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 23% 6x chparam (0 sec), 17% 5x opt_clean (0 sec), ...
+Time spent: 20% 4x opt_merge (0 sec), 17% 6x chparam (0 sec), ...

@@ -187,6 +187,6 @@ Creating SMT-LIBv2 representation of module $paramod$879dbfc00925c982a212d552fc5
 Creating SMT-LIBv2 representation of module $paramod$1b6f383915c20217baca1955fe137abee0d88299\cascade_counter.
 Creating SMT-LIBv2 representation of module cascade_counter_assert.
 
-End of script. Logfile hash: c5b0bce3e8, CPU: user 0.02s system 0.00s, MEM: 15.07 MB peak
+End of script. Logfile hash: c5b0bce3e8, CPU: user 0.01s system 0.01s, MEM: 15.07 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 61% 2x write_smt2 (0 sec), 25% 2x read_rtlil (0 sec), ...
+Time spent: 54% 2x write_smt2 (0 sec), 33% 2x read_rtlil (0 sec), ...

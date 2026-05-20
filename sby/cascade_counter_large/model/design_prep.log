@@ -101,6 +101,6 @@ Removed 0 unused cells and 28 unused wires.
 13. Executing RTLIL backend.
 Output filename: ../model/design_prep.il
 
-End of script. Logfile hash: 028f90507e, CPU: user 0.04s system 0.02s, MEM: 15.07 MB peak
+End of script. Logfile hash: 028f90507e, CPU: user 0.03s system 0.01s, MEM: 15.07 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 32% 4x opt_clean (0 sec), 17% 1x check (0 sec), ...
+Time spent: 31% 4x opt_clean (0 sec), 11% 1x opt_expr (0 sec), ...

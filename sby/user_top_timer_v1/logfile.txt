@@ -1,0 +1,49 @@
+SBY  3:59:29 [sby/user_top_timer_v1] Removing directory '/workspace/sby/user_top_timer_v1'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/user_top_timer_v1.sv' to '/workspace/sby/user_top_timer_v1/src/user_top_timer_v1.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/editable_countdown.sv' to '/workspace/sby/user_top_timer_v1/src/editable_countdown.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/restartable_rate_generator.sv' to '/workspace/sby/user_top_timer_v1/src/restartable_rate_generator.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/rising_edge_detector.sv' to '/workspace/sby/user_top_timer_v1/src/rising_edge_detector.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/edit_mode_selector.sv' to '/workspace/sby/user_top_timer_v1/src/edit_mode_selector.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/pwm_generator.sv' to '/workspace/sby/user_top_timer_v1/src/pwm_generator.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_auto_repeat.sv' to '/workspace/sby/user_top_timer_v1/src/button_auto_repeat.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_hold_detect.sv' to '/workspace/sby/user_top_timer_v1/src/button_hold_detect.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_hold_pulse.sv' to '/workspace/sby/user_top_timer_v1/src/button_hold_pulse.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/mod_n_counter.sv' to '/workspace/sby/user_top_timer_v1/src/mod_n_counter.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/arming_latch.sv' to '/workspace/sby/user_top_timer_v1/src/arming_latch.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/up_down_counter_rst.sv' to '/workspace/sby/user_top_timer_v1/src/up_down_counter_rst.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/sby/user_top_timer_v1_assert.sv' to '/workspace/sby/user_top_timer_v1/src/user_top_timer_v1_assert.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] engine_0: smtbmc z3
+SBY  3:59:29 [sby/user_top_timer_v1] base: starting process "cd sby/user_top_timer_v1/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:59:30 [sby/user_top_timer_v1] base: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] prep: starting process "cd sby/user_top_timer_v1/model; yosys -ql design_prep.log design_prep.ys"
+SBY  3:59:30 [sby/user_top_timer_v1] prep: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] smt2: starting process "cd sby/user_top_timer_v1/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:59:30 [sby/user_top_timer_v1] smt2: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: starting process "cd sby/user_top_timer_v1; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: starting process "cd sby/user_top_timer_v1; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:02  Temporal induction successful.
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:02  Status: passed
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: finished (returncode=0)
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: Status returned by engine for induction: pass
+SBY  3:59:33 [sby/user_top_timer_v1] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY  3:59:33 [sby/user_top_timer_v1] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 did not produce any traces
+SBY  3:59:33 [sby/user_top_timer_v1] summary: successful proof by k-induction.
+SBY  3:59:33 [sby/user_top_timer_v1] DONE (PASS, rc=0)

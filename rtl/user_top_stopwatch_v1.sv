@@ -22,8 +22,10 @@ module user_top_stopwatch_v1 #(
     /* verilator lint_on UNUSED */
 ) (
     input logic clk,
+    /* verilator lint_off UNUSED */
     input logic [3:0] button,
     input logic [9:0] sw,
+    /* verilator lint_on UNUSED */
     output logic [9:0] led,
     output logic [6:0] hours_disp,
     output logic [6:0] minutes_disp,

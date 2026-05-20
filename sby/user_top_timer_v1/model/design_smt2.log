@@ -1,0 +1,543 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \user_top_timer_v1_assert
+Used module:     $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010
+Used module:         $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown
+Used module:             $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010
+Used module:             $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter
+Used module:         $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator
+Used module:             $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter
+Used module:         $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:             $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+Used module:             \arming_latch
+Used module:             $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:                 \rising_edge_detector
+Used module:                 $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:                     $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter
+Used module:         $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat
+Used module:             $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101
+Used module:                 $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter
+Used module:             $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001
+Used module:         $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown
+Used module:             $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst
+
+2.2. Analyzing design hierarchy..
+Top module:  \user_top_timer_v1_assert
+Used module:     $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010
+Used module:         $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown
+Used module:             $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst
+Used module:         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010
+Used module:             $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter
+Used module:         $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator
+Used module:             $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter
+Used module:         $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:             $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter
+Used module:             \arming_latch
+Used module:             $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:                 \rising_edge_detector
+Used module:                 $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010
+Used module:                     $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter
+Used module:         $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat
+Used module:             $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101
+Used module:                 $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter
+Used module:             $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001
+Used module:         $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown
+Used module:             $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst
+Removed 0 unused modules.
+Module user_top_timer_v1_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== user_top_timer_v1_assert ===
+
+   Number of wires:                143
+   Number of wire bits:            441
+   Number of public wires:          62
+   Number of public wire bits:     254
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                148
+     $add                            3
+     $anyinit                       28
+     $anyseq                        17
+     $assert                        16
+     $assume                         1
+     $eq                             5
+     $ff                             9
+     $initstate                      1
+     $logic_and                     14
+     $logic_not                     11
+     $logic_or                       3
+     $lt                             3
+     $mul                            2
+     $mux                           28
+     $ne                             4
+     $not                            1
+     $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010      1
+     $reduce_bool                    1
+
+=== rising_edge_detector ===
+
+   Number of wires:                  6
+   Number of wire bits:              6
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $anyinit                        1
+     $assume                         1
+     $logic_and                      1
+     $logic_not                      1
+     $not                            1
+
+=== arming_latch ===
+
+   Number of wires:                  7
+   Number of wire bits:              7
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $assume                         1
+     $ff                             1
+     $mux                            2
+     $not                            1
+
+=== $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010 ===
+
+   Number of wires:                 50
+   Number of wire bits:            107
+   Number of public wires:          29
+   Number of public wire bits:      86
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 39
+     $assume                         1
+     $ff                             1
+     $logic_and                     15
+     $logic_not                      6
+     $logic_or                       2
+     $mux                            3
+     $not                            1
+     $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown      1
+     $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat      2
+     $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator      1
+     $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown      2
+     $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+     $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010      1
+     $reduce_or                      1
+     rising_edge_detector            1
+
+=== $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010 ===
+
+   Number of wires:                  8
+   Number of wire bits:             11
+   Number of public wires:           5
+   Number of public wire bits:       8
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $anyinit                        1
+     $assume                         1
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+     $not                            1
+     $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter      1
+
+=== $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001 ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $anyinit                        1
+     $assume                         1
+     $not                            1
+
+=== $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010 ===
+
+   Number of wires:                 12
+   Number of wire bits:             17
+   Number of public wires:          10
+   Number of public wire bits:      13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $eq                             1
+     $logic_and                      2
+     $logic_not                      1
+     $mux                            1
+     $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter      1
+     $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+     $shl                            1
+     arming_latch                    1
+     rising_edge_detector            1
+
+=== $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010 ===
+
+   Number of wires:                  4
+   Number of wire bits:              4
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+     rising_edge_detector            1
+
+=== $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010 ===
+
+   Number of wires:                  7
+   Number of wire bits:             10
+   Number of public wires:           6
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+     $lt                             1
+     $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter      1
+
+=== $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101 ===
+
+   Number of wires:                  7
+   Number of wire bits:              9
+   Number of public wires:           6
+   Number of public wire bits:       8
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+     $lt                             1
+     $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter      1
+
+=== $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:            135
+   Number of public wires:           5
+   Number of public wire bits:      55
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst ===
+
+   Number of wires:                 15
+   Number of wire bits:             55
+   Number of public wires:           5
+   Number of public wire bits:      10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 12
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $logic_not                      1
+     $mux                            5
+     $not                            1
+     $sub                            1
+
+=== $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown ===
+
+   Number of wires:                 17
+   Number of wire bits:             22
+   Number of public wires:          11
+   Number of public wire bits:      16
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $logic_and                      4
+     $logic_not                      3
+     $mux                            1
+     $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst      1
+     $xor                            1
+
+=== $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             20
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             15
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator ===
+
+   Number of wires:                  5
+   Number of wire bits:             30
+   Number of public wires:           4
+   Number of public wire bits:      29
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $lt                             1
+     $mux                            1
+     $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter      1
+
+=== $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             25
+   Number of public wires:           5
+   Number of public wire bits:      11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat ===
+
+   Number of wires:                  7
+   Number of wire bits:              7
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $and                            1
+     $or                             1
+     $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101      1
+     $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001      1
+     rising_edge_detector            1
+
+=== $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst ===
+
+   Number of wires:                 15
+   Number of wire bits:             47
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 12
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $logic_not                      1
+     $mux                            5
+     $not                            1
+     $sub                            1
+
+=== $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown ===
+
+   Number of wires:                 17
+   Number of wire bits:             21
+   Number of public wires:          11
+   Number of public wire bits:      15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $logic_and                      4
+     $logic_not                      3
+     $mux                            1
+     $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst      1
+     $xor                            1
+
+=== $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter ===
+
+   Number of wires:                 10
+   Number of wire bits:             25
+   Number of public wires:           5
+   Number of public wire bits:      11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $assume                         1
+     $ff                             1
+     $ge                             1
+     $mux                            3
+     $not                            1
+
+=== design hierarchy ===
+
+   user_top_timer_v1_assert          1
+     $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010      1
+       $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown      1
+         $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst      1
+       $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat      2
+         $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101      1
+           $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter      1
+         $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001      1
+         rising_edge_detector        1
+       $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator      1
+         $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter      1
+       $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown      2
+         $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst      1
+       $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+         $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter      1
+         $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+           $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010      1
+             $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter      1
+           rising_edge_detector      1
+         arming_latch                1
+         rising_edge_detector        1
+       $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010      1
+         $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter      1
+       rising_edge_detector          1
+
+   Number of wires:                460
+   Number of wire bits:           1161
+   Number of public wires:         254
+   Number of public wire bits:     641
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                354
+     $add                           12
+     $and                            2
+     $anyinit                       36
+     $anyseq                        17
+     $assert                        16
+     $assume                        20
+     $eq                            10
+     $ff                            20
+     $ge                             9
+     $initstate                      1
+     $logic_and                     52
+     $logic_not                     39
+     $logic_or                       5
+     $lt                             7
+     $mul                            2
+     $mux                           71
+     $ne                             4
+     $not                           20
+     $or                             2
+     $reduce_bool                    1
+     $reduce_or                      1
+     $shl                            1
+     $sub                            3
+     $xor                            3
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$0520a8024d085281c8b15ace107a16030e45c456\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\up_down_counter_rst.
+Creating SMT-LIBv2 representation of module $paramod$5158db0db262216b7514ddd9dde3669b3121fd7c\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$879dbfc00925c982a212d552fc5978bb0c7fb37e\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$890fba0b3c21b9237f38192f370c76fbb48cda81\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\up_down_counter_rst.
+Creating SMT-LIBv2 representation of module $paramod$c323cfdf59e74a95f68d9d071bc4fcafc71795f2\mod_n_counter.
+Creating SMT-LIBv2 representation of module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000000001.
+Creating SMT-LIBv2 representation of module arming_latch.
+Creating SMT-LIBv2 representation of module rising_edge_detector.
+Creating SMT-LIBv2 representation of module $paramod$102c1f9c16f57dfc176487fa49b1b5bdf55c0c56\editable_countdown.
+Creating SMT-LIBv2 representation of module $paramod$5cf330bda4136d8ce2696f024b5d077f073ed840\pwm_generator.
+Creating SMT-LIBv2 representation of module $paramod$c225a950ea66c40401d351bd0d5970960ad14935\editable_countdown.
+Creating SMT-LIBv2 representation of module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000000101.
+Creating SMT-LIBv2 representation of module $paramod\button_hold_detect\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Creating SMT-LIBv2 representation of module $paramod\restartable_rate_generator\CYCLE_COUNT=s32'00000000000000000000000000001010.
+Creating SMT-LIBv2 representation of module $paramod$50c3321bd7a32b6bbed222f99e21febc7a4c7a8f\button_auto_repeat.
+Creating SMT-LIBv2 representation of module $paramod\button_hold_pulse\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Creating SMT-LIBv2 representation of module $paramod\edit_mode_selector\HOLD_CYCLES=s32'00000000000000000000000000001010.
+Creating SMT-LIBv2 representation of module $paramod\user_top_timer_v1\CYCLES_PER_SECOND=s32'00000000000000000000000000001010.
+Creating SMT-LIBv2 representation of module user_top_timer_v1_assert.
+
+End of script. Logfile hash: 8f0f0712b0, CPU: user 0.03s system 0.00s, MEM: 14.79 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 71% 2x write_smt2 (0 sec), 21% 2x read_rtlil (0 sec), ...

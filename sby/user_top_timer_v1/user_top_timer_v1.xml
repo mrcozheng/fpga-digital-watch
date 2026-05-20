@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-05-20T03:59:33" hostname="13300959c13e" package="user_top_timer_v1" id="0" name="default" tests="16" errors="0" failures="0" time="3" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:54.10-54.43" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:54.10-54.43" id="$assert$user_top_timer_v1_assert.sv:54$135">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:108.7-108.84" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:108.7-108.84" id="a_cause_of_change">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:71.7-71.56" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:71.7-71.56" id="a_edit_over_run">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:76.7-76.85" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:76.7-76.85" id="a_edit_s">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:93.19-93.76" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:93.19-93.76" id="a_hour_edit">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:91.18-91.62" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:91.18-91.62" id="a_hour_min_hold">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:90.18-90.62" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:90.18-90.62" id="a_hour_sec_hold">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:59.11-59.38" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:59.11-59.38" id="a_init">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:60.11-60.86" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:60.11-60.86" id="a_init_no_blank">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:63.15-63.96" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:63.15-63.96" id="a_max_counts">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:94.18-94.74" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:94.18-94.74" id="a_min_edit">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:89.19-89.61" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:89.19-89.61" id="a_min_sec_hold">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:67.25-67.92" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:67.25-67.92" id="a_no_run_and_edit">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:80.47-80.91" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:80.47-80.91" id="a_no_run_when_zero">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:95.18-95.74" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:95.18-95.74" id="a_sec_edit">
+</testcase>
+<testcase classname="default" name="Property ASSERT in user_top_timer_v1_assert at user_top_timer_v1_assert.sv:103.7-103.66" time="0" type="ASSERT" location="user_top_timer_v1_assert.sv:103.7-103.66" id="a_time_change">
+</testcase>
+<system-out>SBY  3:59:29 [sby/user_top_timer_v1] Removing directory '/workspace/sby/user_top_timer_v1'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/user_top_timer_v1.sv' to '/workspace/sby/user_top_timer_v1/src/user_top_timer_v1.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/editable_countdown.sv' to '/workspace/sby/user_top_timer_v1/src/editable_countdown.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/restartable_rate_generator.sv' to '/workspace/sby/user_top_timer_v1/src/restartable_rate_generator.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/rising_edge_detector.sv' to '/workspace/sby/user_top_timer_v1/src/rising_edge_detector.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/edit_mode_selector.sv' to '/workspace/sby/user_top_timer_v1/src/edit_mode_selector.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/pwm_generator.sv' to '/workspace/sby/user_top_timer_v1/src/pwm_generator.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_auto_repeat.sv' to '/workspace/sby/user_top_timer_v1/src/button_auto_repeat.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_hold_detect.sv' to '/workspace/sby/user_top_timer_v1/src/button_hold_detect.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/button_hold_pulse.sv' to '/workspace/sby/user_top_timer_v1/src/button_hold_pulse.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/mod_n_counter.sv' to '/workspace/sby/user_top_timer_v1/src/mod_n_counter.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/arming_latch.sv' to '/workspace/sby/user_top_timer_v1/src/arming_latch.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/rtl/up_down_counter_rst.sv' to '/workspace/sby/user_top_timer_v1/src/up_down_counter_rst.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] Copy '/workspace/sby/user_top_timer_v1_assert.sv' to '/workspace/sby/user_top_timer_v1/src/user_top_timer_v1_assert.sv'.
+SBY  3:59:29 [sby/user_top_timer_v1] engine_0: smtbmc z3
+SBY  3:59:29 [sby/user_top_timer_v1] base: starting process &quot;cd sby/user_top_timer_v1/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  3:59:30 [sby/user_top_timer_v1] base: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] prep: starting process &quot;cd sby/user_top_timer_v1/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  3:59:30 [sby/user_top_timer_v1] prep: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] smt2: starting process &quot;cd sby/user_top_timer_v1/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  3:59:30 [sby/user_top_timer_v1] smt2: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: starting process &quot;cd sby/user_top_timer_v1; yosys-smtbmc -s z3 --presat --noprogress -t 3  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: starting process &quot;cd sby/user_top_timer_v1; yosys-smtbmc -s z3 --presat -i --noprogress -t 3  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: finished (returncode=0)
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  3:59:30 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:02  Temporal induction successful.
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: ##   0:00:02  Status: passed
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: finished (returncode=0)
+SBY  3:59:33 [sby/user_top_timer_v1] engine_0.induction: Status returned by engine for induction: pass
+SBY  3:59:33 [sby/user_top_timer_v1] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY  3:59:33 [sby/user_top_timer_v1] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  3:59:33 [sby/user_top_timer_v1] summary: engine_0 did not produce any traces
+SBY  3:59:33 [sby/user_top_timer_v1] summary: successful proof by k-induction.
+SBY  3:59:33 [sby/user_top_timer_v1] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

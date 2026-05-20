@@ -1,0 +1,513 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: mod_n_counter.sv
+Parsing formal SystemVerilog input from `mod_n_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\mod_n_counter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: user_top.sv
+Parsing formal SystemVerilog input from `user_top.sv' to AST representation.
+Storing AST representation for module `$abstract\user_top'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: user_top_brightness_wrapper.sv
+Parsing formal SystemVerilog input from `user_top_brightness_wrapper.sv' to AST representation.
+Storing AST representation for module `$abstract\user_top_brightness_wrapper'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: user_top_brightness_wrapper_assert.sv
+Parsing formal SystemVerilog input from `user_top_brightness_wrapper_assert.sv' to AST representation.
+Storing AST representation for module `$abstract\user_top_brightness_wrapper_assert'.
+Successfully finished Verilog frontend.
+Parameter \CYCLES_PER_SECOND = 8000
+
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\user_top_brightness_wrapper_assert'.
+Parameter \CYCLES_PER_SECOND = 8000
+Generating RTLIL representation for module `$paramod\user_top_brightness_wrapper_assert\CYCLES_PER_SECOND=32'00000000000000000001111101000000'.
+
+6. Executing PREP pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.2. Executing AST frontend in derive mode using pre-parsed AST for module `\user_top_brightness_wrapper_assert'.
+Generating RTLIL representation for module `\user_top_brightness_wrapper_assert'.
+
+6.2.1. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Parameter \CYCLES_PER_SECOND = 8000
+
+6.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\user_top_brightness_wrapper'.
+Parameter \CYCLES_PER_SECOND = 8000
+Generating RTLIL representation for module `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+
+6.2.3. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Parameter \CYCLES_PER_SECOND = 8000
+
+6.2.4. Executing AST frontend in derive mode using pre-parsed AST for module `\user_top'.
+Parameter \CYCLES_PER_SECOND = 8000
+Generating RTLIL representation for module `$paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Parameter \N = 8
+Parameter \WIDTH = 3
+
+6.2.5. Executing AST frontend in derive mode using pre-parsed AST for module `\mod_n_counter'.
+Parameter \N = 8
+Parameter \WIDTH = 3
+Generating RTLIL representation for module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+
+6.2.6. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+
+6.2.7. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Removing unused module `$abstract\user_top_brightness_wrapper_assert'.
+Removing unused module `$abstract\user_top_brightness_wrapper'.
+Removing unused module `$abstract\user_top'.
+Removing unused module `$abstract\mod_n_counter'.
+Removed 4 unused modules.
+Module user_top_brightness_wrapper_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6.3. Executing PROC pass (convert processes to netlists).
+
+6.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:25$121 in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Marked 1 switch rules as full_case in process $proc$mod_n_counter.sv:0$118 in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Removed 1 dead cases from process $proc$user_top_brightness_wrapper.sv:0$103 in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Marked 1 switch rules as full_case in process $proc$user_top_brightness_wrapper.sv:0$103 in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Removed a total of 1 dead cases.
+
+6.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 9 assignments to connections.
+
+6.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$122'.
+  Set init value: \count = 3'000
+
+6.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+6.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~10 debug messages>
+
+6.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$122'.
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$121'.
+     1/1: $0\count[2:0]
+Creating decoders for process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$118'.
+     1/1: $1\next_count[2:0]
+Creating decoders for process `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$proc$user_top_brightness_wrapper.sv:0$103'.
+     1/1: $1\pwm_en[0:0]
+Creating decoders for process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:0$100'.
+Creating decoders for process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:66$88'.
+Creating decoders for process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:63$84'.
+Creating decoders for process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+     1/6: $0$formal$user_top_brightness_wrapper_assert.sv:56$57_EN[0:0]$71
+     2/6: $0$formal$user_top_brightness_wrapper_assert.sv:56$57_CHECK[0:0]$70
+     3/6: $0$formal$user_top_brightness_wrapper_assert.sv:57$58_EN[0:0]$73
+     4/6: $0$formal$user_top_brightness_wrapper_assert.sv:57$58_CHECK[0:0]$72
+     5/6: $0$formal$user_top_brightness_wrapper_assert.sv:58$59_EN[0:0]$75
+     6/6: $0$formal$user_top_brightness_wrapper_assert.sv:58$59_CHECK[0:0]$74
+Creating decoders for process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+     1/6: $0$formal$user_top_brightness_wrapper_assert.sv:47$54_EN[0:0]$64
+     2/6: $0$formal$user_top_brightness_wrapper_assert.sv:47$54_CHECK[0:0]$63
+     3/6: $0$formal$user_top_brightness_wrapper_assert.sv:48$55_EN[0:0]$66
+     4/6: $0$formal$user_top_brightness_wrapper_assert.sv:48$55_CHECK[0:0]$65
+     5/6: $0$formal$user_top_brightness_wrapper_assert.sv:49$56_EN[0:0]$68
+     6/6: $0$formal$user_top_brightness_wrapper_assert.sv:49$56_CHECK[0:0]$67
+
+6.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.\next_count' from process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$118'.
+No latch inferred for signal `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.\pwm_en' from process `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$proc$user_top_brightness_wrapper.sv:0$103'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:43$52_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:0$100'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:43$52_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:0$100'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:67$61_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:66$88'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:67$61_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:66$88'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:63$60_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:63$84'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:63$60_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:63$84'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:56$57_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:56$57_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:57$58_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:57$58_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:58$59_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:58$59_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:47$54_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:47$54_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:48$55_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:48$55_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:49$56_CHECK' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+No latch inferred for signal `\user_top_brightness_wrapper_assert.$formal$user_top_brightness_wrapper_assert.sv:49$56_EN' from process `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+
+6.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.\count' using process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$121'.
+  created $dff cell `$procdff$160' with positive edge clock.
+
+6.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$122'.
+Found and cleaned up 2 empty switches in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$121'.
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:25$121'.
+Found and cleaned up 1 empty switch in `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$118'.
+Removing empty process `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.$proc$mod_n_counter.sv:0$118'.
+Found and cleaned up 1 empty switch in `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$proc$user_top_brightness_wrapper.sv:0$103'.
+Removing empty process `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$proc$user_top_brightness_wrapper.sv:0$103'.
+Removing empty process `user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:0$100'.
+Removing empty process `user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:66$88'.
+Removing empty process `user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:63$84'.
+Found and cleaned up 3 empty switches in `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+Removing empty process `user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:55$69'.
+Found and cleaned up 3 empty switches in `\user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+Removing empty process `user_top_brightness_wrapper_assert.$proc$user_top_brightness_wrapper_assert.sv:46$62'.
+Cleaned up 10 empty switches.
+
+6.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+<suppressed ~1 debug messages>
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module \user_top_brightness_wrapper_assert..
+Removed 0 unused cells and 67 unused wires.
+<suppressed ~4 debug messages>
+
+6.6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter...
+Checking module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000...
+Checking module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000...
+Checking module user_top_brightness_wrapper_assert...
+Found and reported 0 problems.
+
+6.7. Executing OPT pass (performing simple optimizations).
+
+6.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\user_top_brightness_wrapper_assert'.
+<suppressed ~6 debug messages>
+Removed a total of 4 cells.
+
+6.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \user_top_brightness_wrapper_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+6.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+  Optimizing cells in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+  Optimizing cells in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+  Optimizing cells in module \user_top_brightness_wrapper_assert.
+Performed a total of 0 changes.
+
+6.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `\user_top_brightness_wrapper_assert'.
+Removed a total of 0 cells.
+
+6.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module \user_top_brightness_wrapper_assert..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~2 debug messages>
+
+6.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \user_top_brightness_wrapper_assert..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+6.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+  Optimizing cells in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+  Optimizing cells in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+  Optimizing cells in module \user_top_brightness_wrapper_assert.
+Performed a total of 0 changes.
+
+6.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `\user_top_brightness_wrapper_assert'.
+Removed a total of 0 cells.
+
+6.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module \user_top_brightness_wrapper_assert..
+
+6.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.7.14. Finished OPT passes. (There is nothing left to do.)
+
+6.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 7) from mux cell $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$ternary$user_top.sv:42$115 ($mux).
+Removed top 1 bits (of 7) from mux cell $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$ternary$user_top.sv:43$116 ($mux).
+Removed top 2 bits (of 7) from mux cell $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$ternary$user_top.sv:44$117 ($mux).
+Removed top 1 bits (of 2) from port B of cell $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$procmux$134_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$lt$user_top_brightness_wrapper.sv:71$104 ($lt).
+Removed top 1 bits (of 3) from port B of cell $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.$lt$user_top_brightness_wrapper.sv:72$105 ($lt).
+Removed top 2 bits (of 7) from mux cell user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:68$92 ($mux).
+Removed top 1 bits (of 7) from mux cell user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:69$94 ($mux).
+Removed top 2 bits (of 7) from mux cell user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:70$97 ($mux).
+Removed top 2 bits (of 7) from wire user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:68$92_Y.
+Removed top 1 bits (of 7) from wire user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:69$94_Y.
+Removed top 2 bits (of 7) from wire user_top_brightness_wrapper_assert.$ternary$user_top_brightness_wrapper_assert.sv:70$97_Y.
+
+6.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module \user_top_brightness_wrapper_assert..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+6.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.11. Executing OPT pass (performing simple optimizations).
+
+6.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter.
+Optimizing module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000.
+Optimizing module user_top_brightness_wrapper_assert.
+
+6.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter'.
+Finding identical cells in module `$paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `$paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000'.
+Finding identical cells in module `\user_top_brightness_wrapper_assert'.
+Removed a total of 0 cells.
+
+6.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter..
+Finding unused cells or wires in module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000..
+Finding unused cells or wires in module \user_top_brightness_wrapper_assert..
+
+6.11.4. Finished fast OPT passes.
+
+6.12. Printing statistics.
+
+=== $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter ===
+
+   Number of wires:                  9
+   Number of wire bits:             19
+   Number of public wires:           5
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $add                            1
+     $dff                            1
+     $ge                             1
+     $mux                            3
+
+=== $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000 ===
+
+   Number of wires:                 11
+   Number of wire bits:             59
+   Number of public wires:          10
+   Number of public wire bits:      49
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $mux                            4
+     $not                            1
+
+=== $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000 ===
+
+   Number of wires:                 24
+   Number of wire bits:             66
+   Number of public wires:          16
+   Number of public wire bits:      58
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $eq                             3
+     $logic_not                      2
+     $logic_or                       3
+     $lt                             3
+     $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+     $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+     $pmux                           1
+
+=== user_top_brightness_wrapper_assert ===
+
+   Number of wires:                 39
+   Number of wire bits:            115
+   Number of public wires:          12
+   Number of public wire bits:      61
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 38
+     $assert                         9
+     $eq                             5
+     $initstate                      1
+     $logic_and                      5
+     $mux                           16
+     $not                            1
+     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+
+=== design hierarchy ===
+
+   user_top_brightness_wrapper_assert      1
+     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+       $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter      1
+       $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000      1
+
+   Number of wires:                 83
+   Number of wire bits:            259
+   Number of public wires:          43
+   Number of public wire bits:     177
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 60
+     $add                            1
+     $assert                         9
+     $dff                            1
+     $eq                             8
+     $ge                             1
+     $initstate                      1
+     $logic_and                      5
+     $logic_not                      2
+     $logic_or                       3
+     $lt                             3
+     $mux                           23
+     $not                            2
+     $pmux                           1
+
+6.13. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter...
+Checking module $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000...
+Checking module $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000...
+Checking module user_top_brightness_wrapper_assert...
+Found and reported 0 problems.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+
+7.2. Analyzing design hierarchy..
+Top module:  \user_top_brightness_wrapper_assert
+Used module:     $paramod\user_top_brightness_wrapper\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Used module:         $paramod$b875bd126646b710a67efcb636e2a23a55b04799\mod_n_counter
+Used module:         $paramod\user_top\CYCLES_PER_SECOND=s32'00000000000000000001111101000000
+Removed 0 unused modules.
+Module user_top_brightness_wrapper_assert directly or indirectly contains formal properties -> setting "keep" attribute.
+
+8. Executing jny backend.
+
+9. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: deca9835e0, CPU: user 0.05s system 0.01s, MEM: 14.63 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 18% 6x opt_expr (0 sec), 17% 5x opt_clean (0 sec), ...
