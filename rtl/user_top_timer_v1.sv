@@ -41,10 +41,6 @@ module user_top_timer_v1 #(
 );
 
   assign led = 10'b0;
-
-  // -------------------------
-  // Core Timer State & Checks
-  // -------------------------
   logic [4:0] hours;
   logic [5:0] minutes;
   logic [5:0] seconds;
@@ -54,22 +50,12 @@ module user_top_timer_v1 #(
 
   // The timer is strictly zero when all components are zero
   assign timer_is_zero = (hours == 5'd0) && (minutes == 6'd0) && (seconds == 6'd0);
-
-  // -------------------------
-  // Input Processing
-  // -------------------------
   logic btn0_press;
-
-  // Edge detector exclusively for Start/Pause toggling
   rising_edge_detector u_edge_btn0 (
       .clk   (clk),
       .sig_in(button[0]),
       .rise  (btn0_press)
   );
-
-  // -------------------------
-  // Mode Selection (Set Mode)
-  // -------------------------
   logic [2:0] mode_enable;
   logic is_editing;
   logic edit_btn;
@@ -87,17 +73,11 @@ module user_top_timer_v1 #(
       .mode_enable(mode_enable)
   );
 
-  // -------------------------
-  // FSM Control for is_running
-  // -------------------------
   logic start_pause_event;
   assign start_pause_event = btn0_press && !is_editing;
 
   always_ff @(posedge clk) begin
     if (is_running) begin
-      // FIX: Added 'is_editing' so if both modes trigger simultaneously,
-      // the running state gracefully exits on the subsequent clock cycle 
-      // (satisfying the 1-cycle grace assertion).
       if (timer_is_zero || start_pause_event || is_editing) begin
         is_running <= 1'b0;
       end
@@ -123,9 +103,6 @@ module user_top_timer_v1 #(
       .tick(tick_1hz)
   );
 
-  // -------------------------
-  // Auto-Repeat for Edit Mode
-  // -------------------------
   logic inc_pulse, dec_pulse;
 
   button_auto_repeat #(
@@ -146,9 +123,6 @@ module user_top_timer_v1 #(
       .pulse (dec_pulse)
   );
 
-  // -------------------------
-  // Countdown Logic (Cascaded)
-  // -------------------------
   /* verilator lint_off UNUSEDSIGNAL */
   logic sec_borrow, min_borrow, hr_borrow;
   /* verilator lint_on UNUSEDSIGNAL */
@@ -156,8 +130,6 @@ module user_top_timer_v1 #(
       .MAX  (59),
       .WIDTH(6)
   ) u_sec (
-      // FIX: Gating tick_1hz with is_running prevents delayed phantom ticks 
-      // from the rate generator from bypassing the paused state!
       .clk       (clk),
       .clr       (1'b0),
       .tick      (tick_1hz && is_running),
@@ -196,9 +168,6 @@ module user_top_timer_v1 #(
       .borrow_out(hr_borrow)
   );
 
-  // -------------------------
-  // Displays & Blanking
-  // -------------------------
   assign hours_disp   = {2'b00, hours};
   assign minutes_disp = {1'b0, minutes};
   assign seconds_disp = {1'b0, seconds};

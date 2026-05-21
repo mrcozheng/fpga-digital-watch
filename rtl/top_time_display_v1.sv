@@ -11,7 +11,6 @@ module top_time_display_v1 #(
     output logic [6:0] HEX1,
     output logic [6:0] HEX0
 );
-  // --- Internal Signals ---
   logic tick_1hz, tick_25hz, tick_1khz;
   logic hms_enable;
 
@@ -52,8 +51,6 @@ module top_time_display_v1 #(
       .run (SW == 2'b10),  // Reset unless selected
       .tick(tick_1khz)
   );
-
-  // --- Tick Rate Multiplexer ---
   // Select the active tick source for the HMS counter
   always_comb begin
     case (SW)
@@ -64,9 +61,6 @@ module top_time_display_v1 #(
       default: hms_enable = tick_1hz;
     endcase
   end
-
-  // --- HMS Counter ---
-  // Tracks hours, minutes, and seconds
   hms_counter hms_inst (
       .clk(CLOCK_50),
       .enable(hms_enable),
@@ -74,9 +68,6 @@ module top_time_display_v1 #(
       .minutes(minutes),
       .seconds(seconds)
   );
-
-  // --- Binary to BCD Conversion ---
-  // Splits binary values into decimal digits for display
   binary_to_bcd bcd_hours (
       .bin ({2'b0, hours}),
       .tens(h_tens),
@@ -92,9 +83,6 @@ module top_time_display_v1 #(
       .tens(s_tens),
       .ones(s_ones)
   );
-
-  // --- Seven-Segment Decoders ---
-  // Converts BCD digits to active-low segment patterns
   seven_segment hex5_dec (
       .digit(h_tens),
       .blank(1'b0),

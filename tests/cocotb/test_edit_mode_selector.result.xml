@@ -1,14 +1,14 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254680" />
-    <testcase name="test_port_widths" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="60" time="0.0004563331604003906" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_mode_enable_zero_initially" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="72" time="0.0007846355438232422" sim_time_ns="91.0" ratio_time="115977.41233667578" />
-    <testcase name="test_short_presses_ignored_when_unarmed" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="86" time="0.0013051033020019531" sim_time_ns="181.0" ratio_time="138686.33978808916" />
-    <testcase name="test_mode_enable_zero_during_long_press" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="99" time="0.000926971435546875" sim_time_ns="141.0" ratio_time="152108.24691358025" />
-    <testcase name="test_long_press_arms" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="113" time="0.0015330314636230469" sim_time_ns="241.0" ratio_time="157204.86220839815" />
-    <testcase name="test_mode_enable_stable_after_arm" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="128" time="0.0018329620361328125" sim_time_ns="291.0" ratio_time="158759.42559833507" />
-    <testcase name="test_short_presses_cycle_modes" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="144" time="0.002470254898071289" sim_time_ns="351.0000000000001" ratio_time="142090.599749059" />
-    <testcase name="test_short_presses_ignored_after_disarm" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="169" time="0.002371072769165039" sim_time_ns="351.0" ratio_time="148034.2588235294" />
-    <testcase name="test_rearming" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="188" time="0.0023605823516845703" sim_time_ns="371.0" ratio_time="157164.60801939198" />
+    <property name="random_seed" value="1779333453" />
+    <testcase name="test_port_widths" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="60" time="0.00048279762268066406" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_mode_enable_zero_initially" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="72" time="0.0017964839935302734" sim_time_ns="91.0" ratio_time="50654.500862641005" />
+    <testcase name="test_short_presses_ignored_when_unarmed" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="86" time="0.0026464462280273438" sim_time_ns="181.0" ratio_time="68393.60576576577" />
+    <testcase name="test_mode_enable_zero_during_long_press" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="99" time="0.002115011215209961" sim_time_ns="141.0" ratio_time="66666.3131552249" />
+    <testcase name="test_long_press_arms" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="113" time="0.0024557113647460938" sim_time_ns="241.0" ratio_time="98138.56932038836" />
+    <testcase name="test_mode_enable_stable_after_arm" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="128" time="0.003124713897705078" sim_time_ns="291.0" ratio_time="93128.52617121929" />
+    <testcase name="test_short_presses_cycle_modes" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="144" time="0.0030214786529541016" sim_time_ns="351.0000000000001" ratio_time="116168.28722480868" />
+    <testcase name="test_short_presses_ignored_after_disarm" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="169" time="0.0024275779724121094" sim_time_ns="351.0" ratio_time="144588.55863288156" />
+    <testcase name="test_rearming" classname="tb_edit_mode_selector" file="/workspace/tests/cocotb/tb_edit_mode_selector.py" lineno="188" time="0.002537250518798828" sim_time_ns="371.0" ratio_time="146221.2726931028" />
   </testsuite>
 </testsuites>

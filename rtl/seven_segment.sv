@@ -1,12 +1,3 @@
-// Seven - segment display decoder for hexadecimal digits . //
-// Parameters :
-// ACTIVE_LOW - 1 for active - low LEDs ( for example , DE1 - SoC), 0 for active - high .
-//
-// Ports :
-// digit [3:0] - Hexadecimal digit to display (0 x0 to 0xF).
-// blank - When high , all segments are turned off.
-// segments [6:0] - Segment outputs [g,f,e,d,c,b,a].
-
 `timescale 1ns / 1ps
 
 module seven_segment #(
@@ -20,7 +11,7 @@ module seven_segment #(
 
   always_comb begin
     if (blank) begin
-      // All segments off (Active-high 0 is off)
+      // All segments off
       segments_active_high = 7'b0000000;
     end else begin
       unique case (digit)
@@ -45,6 +36,5 @@ module seven_segment #(
       endcase
     end
   end
-  // ? true : false
   assign segments = ACTIVE_LOW != 0 ? ~segments_active_high : segments_active_high;
 endmodule

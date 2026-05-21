@@ -8,7 +8,7 @@ module button_hold_pulse #(
 );
 
   logic held;
-
+  // Detect held is high for HOLD_CYCLES
   button_hold_detect #(
       .HOLD_CYCLES(HOLD_CYCLES)
   ) u_detect (

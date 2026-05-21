@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254709" />
-    <testcase name="test_brightness_timepiece_smoke" classname="tb_user_top_brightness_timepiece" file="/workspace/tests/cocotb/tb_user_top_brightness_timepiece.py" lineno="18" time="1.1419603824615479" sim_time_ns="200272.0" ratio_time="175375.61116464" />
+    <property name="random_seed" value="1779333492" />
+    <testcase name="test_brightness_timepiece_smoke" classname="tb_user_top_brightness_timepiece" file="/workspace/tests/cocotb/tb_user_top_brightness_timepiece.py" lineno="18" time="1.7407286167144775" sim_time_ns="200272.0" ratio_time="115050.67365296814" />
   </testsuite>
 </testsuites>

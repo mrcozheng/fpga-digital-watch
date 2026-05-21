@@ -47,12 +47,12 @@ module edit_mode_selector #(
   // Counter runs only while armed ; resets when disarmed
   // We use the inverse of armed to keep the counter at 0 when idle
   // The counter only advances on a short press if we are already in edit mode
-  assign enable_counter = armed && press;  // Fill this in
-  assign reset_counter = !armed;  // Fill this in
+  assign enable_counter = armed && press;
+  assign reset_counter = !armed;
 
   // Disarm on the press that steps past the last mode (count 2 -> 0)
   // Note: enable_counter already includes 'armed' and 'press' logic
-  assign disarm = enable_counter && (count == 2'd2);  // Fill this in
+  assign disarm = enable_counter && (count == 2'd2);
 
   // Output logic
   assign mode_enable = armed ? (3'b001 << count) : 3'b000;

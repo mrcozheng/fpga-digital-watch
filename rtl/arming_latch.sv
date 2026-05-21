@@ -3,7 +3,7 @@ module arming_latch (
     input  logic clk,
     input  logic arm,
     input  logic disarm,
-    output logic armed = '0  //inital state is disarmed
+    output logic armed = '0
 );
   always_ff @(posedge clk) begin
 

@@ -33,10 +33,6 @@ module user_top_watch_v4 #(
 );
 
   assign led = 10'b0;
-
-  // ------------------
-  // Mode & Control
-  // ------------------
   logic [2:0] mode_enable;
 
   // Selects: 000 (Normal), 001 (Sec), 010 (Min), 100 (Hrs)
@@ -67,15 +63,8 @@ module user_top_watch_v4 #(
       .button(button[0]),
       .pulse(dec)
   );
-
-  // ------------------
-  // Clock Divider (Realignment Logic)
-  // ------------------
   logic seconds_tick;
   logic clock_divider_run;
-
-  // FAILURE 2 FIX: Only reset divider when KEY[3] is pressed during SECONDS edit
-  // This allows the divider to continue counting during Min/Hrs edit.
   assign clock_divider_run = !(button[3] && mode_enable[0]);
 
   restartable_rate_generator #(
@@ -86,15 +75,9 @@ module user_top_watch_v4 #(
       .tick(seconds_tick)
   );
 
-  // ------------------
-  // Counters
-  // ------------------
   logic [5:0] seconds, minutes;
   logic [4:0] hours;
   logic minutes_tick, hours_tick;
-
-  // Normal Timekeeping: Carry-overs
-  // Note: To avoid Failure 1 (latched ticks), ensure 'seconds_tick' is combinational in the generator
   assign minutes_tick = (seconds == 6'd59) && seconds_tick;
   assign hours_tick   = (minutes == 6'd59) && minutes_tick;
 
@@ -133,10 +116,6 @@ module user_top_watch_v4 #(
       .dec(dec),
       .count(hours)
   );
-
-  // ------------------
-  // Display & Flashing
-  // ------------------
   logic pwm_out;
   pwm_generator #(
       .PERIOD_CYCLES(CYCLES_PER_SECOND / 2),  // 2 Hz frequency

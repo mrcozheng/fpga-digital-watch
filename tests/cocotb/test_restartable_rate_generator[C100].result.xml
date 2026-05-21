@@ -1,13 +1,13 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254703" />
-    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.00011491775512695312" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.000255584716796875" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.006211519241333008" sim_time_ns="1031.0" ratio_time="165981.93774229454" />
-    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.01632404327392578" sim_time_ns="3021.0" ratio_time="185064.44447040954" />
-    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.005293846130371094" sim_time_ns="1031.0" ratio_time="194754.43271482617" />
-    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.010533809661865234" sim_time_ns="2001.0" ratio_time="189959.76424788375" />
-    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.007014036178588867" sim_time_ns="1031.0" ratio_time="146990.97263673137" />
-    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.04647684097290039" sim_time_ns="7031.0" ratio_time="151279.64493326083" />
+    <property name="random_seed" value="1779333484" />
+    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.0001590251922607422" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0020089149475097656" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.011054754257202148" sim_time_ns="1031.0" ratio_time="93263.04104212047" />
+    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.021622896194458008" sim_time_ns="3021.0" ratio_time="139713.01405841685" />
+    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.010524272918701172" sim_time_ns="1031.0" ratio_time="97964.0121426306" />
+    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.01715254783630371" sim_time_ns="2001.0" ratio_time="116659.05375088612" />
+    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.005951404571533203" sim_time_ns="1031.0" ratio_time="173236.41631279545" />
+    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.054848670959472656" sim_time_ns="7031.0" ratio_time="128189.06779336845" />
   </testsuite>
 </testsuites>

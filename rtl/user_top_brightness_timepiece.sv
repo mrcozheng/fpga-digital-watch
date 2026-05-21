@@ -32,25 +32,17 @@ module user_top_brightness_timepiece #(
     output logic blank_minutes,
     output logic blank_seconds
 );
-  // ------------------------------------------------------------------
-  // PWM Timebase Parameters & Thresholds
-  // ------------------------------------------------------------------
   // 1 ms period calculation
   localparam int PWMPERIOD = CYCLES_PER_SECOND / 1000;
   // Guard calculation ensures width is at least 1 bit
   localparam int PWMWIDTH = (PWMPERIOD > 1) ? $clog2(PWMPERIOD) : 1;
 
-  // Explicitly size thresholds to match PWM_WIDTH bits to prevent Yosys linting/cast errors
   localparam logic [PWMWIDTH-1:0] THRESHOLDDIM = PWMWIDTH'(PWMPERIOD / 8);  // 12.5%
   localparam logic [PWMWIDTH-1:0] THRESHOLDLOW = PWMWIDTH'(PWMPERIOD / 4);  // 25%
   localparam logic [PWMWIDTH-1:0] THRESHOLDMEDIUM = PWMWIDTH'(PWMPERIOD / 2);  // 50%
 
   logic [PWMWIDTH-1:0] pwm_count;
   logic pwm_en;
-
-  // ------------------------------------------------------------------
-  // PWM Counter Instantiation
-  // ------------------------------------------------------------------
   mod_n_counter #(
       .N(PWMPERIOD),
       .WIDTH(PWMWIDTH)
@@ -61,9 +53,7 @@ module user_top_brightness_timepiece #(
       .count(pwm_count)
   );
 
-  // ------------------------------------------------------------------
-  // Duty Cycle Selector Logic (Yosys Compliant Syntax)
-  // ------------------------------------------------------------------
+  // Duty Cycle Selector Logic
   logic [1:0] brightness_sel;
   assign brightness_sel = sw[9:8];
   always_comb begin
@@ -75,10 +65,6 @@ module user_top_brightness_timepiece #(
       default: pwm_en = 1'b1;
     endcase
   end
-
-  // ------------------------------------------------------------------
-  // Core user_top Instantiation
-  // ------------------------------------------------------------------
   logic ut_blank_hours;
   logic ut_blank_minutes;
   logic ut_blank_seconds;
@@ -98,9 +84,7 @@ module user_top_brightness_timepiece #(
       .blank_seconds(ut_blank_seconds)
   );
 
-  // ------------------------------------------------------------------
   // Blanking Signal Modulation
-  // ------------------------------------------------------------------
   assign blank_hours   = ut_blank_hours || !pwm_en;
   assign blank_minutes = ut_blank_minutes || !pwm_en;
   assign blank_seconds = ut_blank_seconds || !pwm_en;

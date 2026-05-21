@@ -6,8 +6,8 @@ module editable_counter #(
     input logic clk,
     input logic tick,  // Count increments on tick when edit_mode is low
     input logic edit_mode,
-    input logic inc,  // Count increments by one when edit_mode is high
-    input logic dec,  // Count decrements by one when edit_mode is high
+    input logic inc,
+    input logic dec,
     output logic [WIDTH -1:0] count
 );
   logic enable;
@@ -25,6 +25,6 @@ module editable_counter #(
   wire dec_event = edit_mode && dec && !inc;
   wire tick_event = !edit_mode && tick;
 
-  assign up = tick_event || inc_event;  // Fill this in
-  assign enable = tick_event || inc_event || dec_event;  // Fill this in
+  assign up = tick_event || inc_event;
+  assign enable = tick_event || inc_event || dec_event;
 endmodule

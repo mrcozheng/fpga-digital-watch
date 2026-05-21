@@ -1,13 +1,13 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254700" />
-    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.000118255615234375" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0002636909484863281" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.000400543212890625" sim_time_ns="41.0" ratio_time="102360.99047619048" />
-    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.0005853176116943359" sim_time_ns="81.0" ratio_time="138386.40488798372" />
-    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="6.794929504394531e-05" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="7.62939453125e-05" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.0004608631134033203" sim_time_ns="51.0" ratio_time="110661.92653905846" />
-    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.0008089542388916016" sim_time_ns="111.0" ratio_time="137214.18921308577" />
+    <property name="random_seed" value="1779333480" />
+    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.0001246929168701172" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0007550716400146484" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.0014200210571289062" sim_time_ns="41.0" ratio_time="28872.811282740095" />
+    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.0015709400177001953" sim_time_ns="81.0" ratio_time="51561.48489907422" />
+    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.00023651123046875" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.00017833709716796875" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.0011229515075683594" sim_time_ns="51.0" ratio_time="45416.030573248405" />
+    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.002295970916748047" sim_time_ns="111.0" ratio_time="48345.560124610594" />
   </testsuite>
 </testsuites>

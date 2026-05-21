@@ -10,23 +10,22 @@ module button_auto_repeat #(
 );
 
 
-  localparam int QUAL_CYCLES = HOLD_CYCLES - REPEAT_CYCLES + 1;
+  localparam int QUALCYCLES = HOLD_CYCLES - REPEAT_CYCLES + 1;
 
   logic rise;
   logic held;
   logic pulse_train;
 
-  // 1. Immediate Edge Detection
-  // Pulses immediately
+  // Immediate Edge Detection
   rising_edge_detector edge_det (
       .clk(clk),
       .sig_in(button),
       .rise(rise)
   );
 
-  // 2. Hold Detection using the QUAL_CYCLES threshold
+  // Hold Detection using QUALCYCLES threshold
   button_hold_detect #(
-      .HOLD_CYCLES(QUAL_CYCLES)
+      .HOLD_CYCLES(QUALCYCLES)
   ) hold_detector (
       .clk(clk),
       .button(button),
@@ -38,8 +37,8 @@ module button_auto_repeat #(
   restartable_rate_generator #(
       .CYCLE_COUNT(REPEAT_CYCLES)
   ) gen_pulse (
-      .clk(clk),
-      .run(held),  // runs when held = 1 (i.e true)
+      .clk (clk),
+      .run (held),
       .tick(pulse_train)
   );
 

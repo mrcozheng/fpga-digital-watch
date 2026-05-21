@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254731" />
-    <testcase name="test_divider_reset_on_exit_seconds_edit" classname="tb_user_top_watch_v4" file="/workspace/tests/cocotb/tb_user_top_watch_v4.py" lineno="28" time="0.0052564144134521484" sim_time_ns="771.0" ratio_time="146677.93277997005" />
+    <property name="random_seed" value="1779333522" />
+    <testcase name="test_divider_reset_on_exit_seconds_edit" classname="tb_user_top_watch_v4" file="/workspace/tests/cocotb/tb_user_top_watch_v4.py" lineno="28" time="0.005805015563964844" sim_time_ns="771.0" ratio_time="132816.18137013307" />
   </testsuite>
 </testsuites>

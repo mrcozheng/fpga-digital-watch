@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254698" />
-    <testcase name="test_pwm_generator" classname="tb_pwm_generator" file="/workspace/tests/cocotb/tb_pwm_generator.py" lineno="12" time="0.0030198097229003906" sim_time_ns="321.0" ratio_time="106298.08810990052" />
+    <property name="random_seed" value="1779333477" />
+    <testcase name="test_pwm_generator" classname="tb_pwm_generator" file="/workspace/tests/cocotb/tb_pwm_generator.py" lineno="12" time="0.0046825408935546875" sim_time_ns="321.0" ratio_time="68552.52464358452" />
   </testsuite>
 </testsuites>

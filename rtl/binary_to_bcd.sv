@@ -1,9 +1,9 @@
 
 `timescale 1ns / 1ps
 module binary_to_bcd (
-    input  logic [6:0] bin,   // binary input , 0 -99
-    output logic [3:0] tens,  // decimal tens digit ( BCD)
-    output logic [3:0] ones   // decimal ones digit ( BCD)
+    input  logic [6:0] bin,
+    output logic [3:0] tens,
+    output logic [3:0] ones
 );
 
   always_comb begin

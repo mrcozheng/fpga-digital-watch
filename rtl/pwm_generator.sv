@@ -25,7 +25,6 @@ module pwm_generator #(
       .count(count)
   );
 
-  // Moore Output Logic:
   // Output is high for count values: 0, 1, 2, ..., (DUTY_CYCLES - 1)
   // This covers exactly DUTY_CYCLES clock cycles.
   always_comb begin

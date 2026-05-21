@@ -8,7 +8,6 @@ module mod_n_counter #(
     input logic enable,
     output logic [WIDTH -1:0] count = '0
 );
-  // Pre-calculate the wrap-around point in a width-safe way
   localparam logic [WIDTH-1:0] MAXVAL = WIDTH'(N - 1);
   logic [WIDTH-1:0] next_count;
 

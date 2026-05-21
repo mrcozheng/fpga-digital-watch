@@ -39,11 +39,6 @@ module user_top_watch_v3 #(
 
   assign led = 10'b0;
 
-
-  // ------------------
-  // Core Functionality
-  // ------------------
-
   // Seconds
   logic seconds_tick;
   logic seconds_edit;
@@ -113,7 +108,7 @@ module user_top_watch_v3 #(
   // KEY[1] Increment Handler
   // Should handle the >0.5s hold for 10Hz repeat
   button_auto_repeat #(
-      //.CYCLES_PER_SECOND(CYCLES_PER_SECOND),
+
       .HOLD_CYCLES  (CYCLES_PER_SECOND / 2),  // 0.5s threshold
       .REPEAT_CYCLES(CYCLES_PER_SECOND / 10)  // 10Hz rate
   ) u_inc_handler (
@@ -149,27 +144,22 @@ module user_top_watch_v3 #(
 
   wire seconds_rollover = (seconds == 6'd59) && seconds_tick;
   wire minutes_rollover = (minutes == 6'd59) && minutes_tick;
-  assign minutes_tick = seconds_rollover;  // Fill in the suitable condition
-  assign hours_tick   = minutes_rollover && seconds_rollover;  // Fill in the suitable condition
+  assign minutes_tick = seconds_rollover;
+  assign hours_tick   = minutes_rollover && seconds_rollover;
 
   // Zero - extend counter values to display outputs
   assign hours_disp   = {2'b0, hours};
   assign minutes_disp = {1'b0, minutes};
   assign seconds_disp = {1'b0, seconds};
 
-  // --------------
-  // Mode Selection
-  // --------------
-
   logic [2:0] mode_enable;
 
   edit_mode_selector #(
-      .HOLD_CYCLES(CYCLES_PER_SECOND)  // Fill in , based on CYCLES_PER_SECOND
+      .HOLD_CYCLES(CYCLES_PER_SECOND)
   ) u_mode_selector (
       .clk(clk),
       .button(button[3]),
       .mode_enable(mode_enable)
-      // Fill in
   );
   logic pwm_out;
   logic rst;
@@ -182,7 +172,6 @@ module user_top_watch_v3 #(
       .rst(rst),
       .pwm_out(pwm_out)
   );
-  // assign
   assign blank_hours   = mode_enable[2] && pwm_out;
   assign blank_minutes = mode_enable[1] && pwm_out;
   assign blank_seconds = mode_enable[0] && pwm_out;

@@ -22,7 +22,7 @@ module cascade_counter #(
   assign en1 = enable && (count0 == W0'(N0 - 1));
   assign en2 = en1 && (count1 == W1'(N1 - 1));
 
-  // 2. Instantiate Stage 0 (Least Significant Counter)
+  // Least Significant Counter
   mod_n_counter #(
       .N(N0),
       .WIDTH(W0)
@@ -33,7 +33,7 @@ module cascade_counter #(
       .count(count0)
   );
 
-  // 3. Instantiate Stage 1 (Middle Counter)
+  // Middle Counter
   mod_n_counter #(
       .N(N1),
       .WIDTH(W1)
@@ -44,7 +44,7 @@ module cascade_counter #(
       .count(count1)
   );
 
-  // 4. Instantiate Stage 2 (Most Significant Counter)
+  // Most Significant Counter
   mod_n_counter #(
       .N(N2),
       .WIDTH(W2)

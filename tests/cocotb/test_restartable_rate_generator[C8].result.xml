@@ -1,13 +1,13 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779254703" />
-    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.00011348724365234375" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0002570152282714844" sim_time_ns="0.0" ratio_time="0.0" />
-    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.0008051395416259766" sim_time_ns="111.0" ratio_time="137864.30085875036" />
-    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.0017807483673095703" sim_time_ns="261.0" ratio_time="146567.5919132414" />
-    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.0007576942443847656" sim_time_ns="111.0" ratio_time="146497.08747640025" />
-    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.0010328292846679688" sim_time_ns="161.0" ratio_time="155882.4893813481" />
-    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.0007457733154296875" sim_time_ns="111.0" ratio_time="148838.79283887468" />
-    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.0036962032318115234" sim_time_ns="591.0000000000001" ratio_time="159893.80532800106" />
+    <property name="random_seed" value="1779333483" />
+    <testcase name="test_cycle_count_parameter" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="35" time="0.00012302398681640625" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_port_widths" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="42" time="0.0003669261932373047" sim_time_ns="0.0" ratio_time="0.0" />
+    <testcase name="test_tick_low_when_not_running" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="52" time="0.0008821487426757812" sim_time_ns="111.0" ratio_time="125829.12" />
+    <testcase name="test_tick_fires_and_period" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="65" time="0.002643585205078125" sim_time_ns="261.0" ratio_time="98729.55844155845" />
+    <testcase name="test_tick_one_cycle_wide" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="111" time="0.001081705093383789" sim_time_ns="111.0" ratio_time="102615.76901035926" />
+    <testcase name="test_counter_resets_on_stop" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="132" time="0.0014045238494873047" sim_time_ns="161.0" ratio_time="114629.59497538618" />
+    <testcase name="test_moore_fsm" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="166" time="0.0011391639709472656" sim_time_ns="111.0" ratio_time="97439.87944746755" />
+    <testcase name="test_comprehensive" classname="tb_restartable_rate_generator" file="/workspace/tests/cocotb/tb_restartable_rate_generator.py" lineno="230" time="0.010964155197143555" sim_time_ns="591.0000000000001" ratio_time="53902.92178224282" />
   </testsuite>
 </testsuites>

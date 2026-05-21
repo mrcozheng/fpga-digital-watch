@@ -21,9 +21,7 @@ module snapshot_mux #(
     if (!hold) begin
       d_frozen <= d;
     end
-    // Implicit else: d_frozen <= d_frozen;
   end
-  //assign q = hold ? d_frozen : d;
   // 2. Combinational Output Selection (Output Mux)
   // When hold is low, 'd' routes directly to 'q' asynchronously.
   // When hold is high, 'q' instantly snaps to the value stored in 'd_frozen'.

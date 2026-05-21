@@ -34,7 +34,6 @@ module user_top_stopwatch_v1 #(
     output logic blank_minutes,
     output logic blank_seconds
 );
-  // Preserve the original switch-to-LED visualization logic to prevent UNUSED warnings for sw
   assign led = clk ? sw : ~sw;
 
   // The stopwatch display fields are always active (never blanked)
@@ -42,9 +41,6 @@ module user_top_stopwatch_v1 #(
   assign blank_minutes = 1'b0;
   assign blank_seconds = 1'b0;
 
-  // -------------------------
-  // Input Processing & Edges
-  // -------------------------
   logic rise_start_stop_raw;
   logic rise_lap_raw;
   logic rise_start_stop;
@@ -74,10 +70,8 @@ module user_top_stopwatch_v1 #(
       rise_lap        = rise_lap_raw;
     end
   end
-
-  // -------------------------
   // Control & FSM Interface
-  // -------------------------
+
   logic control_rst;
   logic counter_enable;
   logic lap_hold;
@@ -91,9 +85,7 @@ module user_top_stopwatch_v1 #(
       .lap_hold       (lap_hold)
   );
 
-  // -------------------------
   // Counter & Display Pipeline
-  // -------------------------
   logic [6:0] minutes;
   logic [5:0] seconds;
   logic [6:0] centiseconds;

@@ -27,7 +27,6 @@ module up_down_counter_rst #(
           else count <= count - 1'b1;
         end
       end else count <= count;
-      // If enable is low, count implicitly remains unchanged (sequential logic)
     end
   end
 endmodule

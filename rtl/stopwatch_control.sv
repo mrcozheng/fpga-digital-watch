@@ -25,15 +25,12 @@ module stopwatch_control (
   // Next-State Logic
   // --------------------------------------------------------
 
-  // 1. counter_rst (single assign)
   // Asserts only if stopped (enable=0), live display (hold=0), and the Lap/Reset button is pressed.
   assign next_counter_rst    = (!counter_enable && !lap_hold && valid_lap);
 
-  // 2. counter_enable (single assign)
   // Toggles between running and stopped on a valid Start/Stop press.
   assign next_counter_enable = valid_start_stop ? ~counter_enable : counter_enable;
 
-  // 3. lap_hold (always_comb block)
   // Handles the freezing and unfreezing of the display.
   always_comb begin
     next_lap_hold = lap_hold;  // Default is to maintain current state
@@ -49,10 +46,7 @@ module stopwatch_control (
       end
     end
   end
-
-  // --------------------------------------------------------
   // Sequential State Update
-  // --------------------------------------------------------
   always_ff @(posedge clk) begin
     counter_rst    <= next_counter_rst;
     counter_enable <= next_counter_enable;

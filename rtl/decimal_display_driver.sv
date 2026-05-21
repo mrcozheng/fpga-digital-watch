@@ -68,14 +68,14 @@ module decimal_display_driver (
       logic [3:0] tens;
       logic [3:0] ones;
 
-      // 1. Convert the 7-bit input (0-99) into two 4-bit BCD digits
+      // Convert into two 4-bit BCD digits
       binary_to_bcd bin_converter (
           .bin (value_a[i]),
           .tens(tens),
           .ones(ones)
       );
 
-      // 2. Instantiate the decoder for the ONES digit (HEX0, HEX2, HEX4)
+      // Instantiate the decoder for the ONES digit (HEX0, HEX2, HEX4)
       seven_segment ones_display (
           .digit   (ones),
           .blank   (blank_a[i]),  // Both digits blank together

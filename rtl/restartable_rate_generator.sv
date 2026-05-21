@@ -19,12 +19,11 @@ module restartable_rate_generator #(
       .WIDTH(WIDTH)
   ) counter_inst (
       .clk   (clk),
-      .rst   (!run),  // Synchronous reset when run is low
-      .enable(run),   // Only increment when run is high
-      .count (count)  // Current count value
+      .rst   (!run),
+      .enable(run),
+      .count (count)
   );
 
-  // Moore Output Logic
   // We must register the 'run' signal to ensure the 'tick' output
   // remains a pure Moore output (depends only on registers).
   always_ff @(posedge clk) begin

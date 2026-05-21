@@ -43,10 +43,6 @@ module user_top_watch_v1 #(
   assign blank_seconds = 1'b0;
 
 
-  // ------------------
-  // Core Functionality
-  // ------------------
-
   // Seconds
   logic seconds_tick;
   logic seconds_edit;
@@ -126,8 +122,8 @@ module user_top_watch_v1 #(
 
   wire seconds_rollover = (seconds == 6'd59) && seconds_tick;
   wire minutes_rollover = (minutes == 6'd59) && minutes_tick;
-  assign minutes_tick = seconds_rollover;  // Fill in the suitable condition
-  assign hours_tick   = minutes_rollover && seconds_rollover;  // Fill in the suitable condition
+  assign minutes_tick = seconds_rollover;
+  assign hours_tick   = minutes_rollover && seconds_rollover;
 
   // Zero - extend counter values to display outputs
   assign hours_disp   = {2'b0, hours};
