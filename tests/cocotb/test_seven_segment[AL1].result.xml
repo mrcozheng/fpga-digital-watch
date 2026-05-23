@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333486" />
-    <testcase name="test_seven_segment" classname="tb_seven_segment" file="/workspace/tests/cocotb/tb_seven_segment.py" lineno="28" time="0.001735687255859375" sim_time_ns="33.0" ratio_time="19012.64175824176" />
+    <property name="random_seed" value="1779501851" />
+    <testcase name="test_seven_segment" classname="tb_seven_segment" file="/workspace/tests/cocotb/tb_seven_segment.py" lineno="28" time="0.0014929771423339844" sim_time_ns="33.0" ratio_time="22103.48642606196" />
   </testsuite>
 </testsuites>

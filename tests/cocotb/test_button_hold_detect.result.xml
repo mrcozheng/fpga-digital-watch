@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333451" />
-    <testcase name="test_button_hold_detect" classname="tb_button_hold_detect" file="/workspace/tests/cocotb/tb_button_hold_detect.py" lineno="17" time="0.0018393993377685547" sim_time_ns="191.0" ratio_time="103838.24549578743" />
+    <property name="random_seed" value="1779501818" />
+    <testcase name="test_button_hold_detect" classname="tb_button_hold_detect" file="/workspace/tests/cocotb/tb_button_hold_detect.py" lineno="17" time="0.0019669532775878906" sim_time_ns="191.0" ratio_time="97104.49260606061" />
   </testsuite>
 </testsuites>

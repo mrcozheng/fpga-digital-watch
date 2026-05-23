@@ -47,14 +47,14 @@ module user_top_stopwatch_v1 #(
   logic rise_lap;
 
   // Capture input edges for button[0] (Start/Stop)
-  rising_edge_detector #() u_edge_start_stop (
+  rising_edge_detector u_edge_start_stop (
       .clk   (clk),
       .sig_in(button[0]),
       .rise  (rise_start_stop_raw)
   );
 
   // Capture input edges for button[1] (Lap/Reset)
-  rising_edge_detector #() u_edge_lap_reset (
+  rising_edge_detector u_edge_lap_reset (
       .clk   (clk),
       .sig_in(button[1]),
       .rise  (rise_lap_raw)
@@ -76,7 +76,7 @@ module user_top_stopwatch_v1 #(
   logic counter_enable;
   logic lap_hold;
 
-  stopwatch_control #() u_control (
+  stopwatch_control u_control (
       .clk            (clk),
       .rise_start_stop(rise_start_stop),
       .rise_lap       (rise_lap),

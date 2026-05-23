@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333449" />
-    <testcase name="test_binary_to_bcd" classname="tb_binary_to_bcd" file="/workspace/tests/cocotb/tb_binary_to_bcd.py" lineno="5" time="0.0037565231323242188" sim_time_ns="100.0" ratio_time="26620.36049758822" />
+    <property name="random_seed" value="1779501817" />
+    <testcase name="test_binary_to_bcd" classname="tb_binary_to_bcd" file="/workspace/tests/cocotb/tb_binary_to_bcd.py" lineno="5" time="0.003908395767211914" sim_time_ns="100.0" ratio_time="25585.945220520953" />
   </testsuite>
 </testsuites>

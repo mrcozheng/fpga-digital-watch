@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333465" />
-    <testcase name="test_hms_counter" classname="tb_hms_counter" file="/workspace/tests/cocotb/tb_hms_counter.py" lineno="27" time="0.0052089691162109375" sim_time_ns="731.0" ratio_time="140334.8692786525" />
+    <property name="random_seed" value="1779501833" />
+    <testcase name="test_hms_counter" classname="tb_hms_counter" file="/workspace/tests/cocotb/tb_hms_counter.py" lineno="27" time="0.004648447036743164" sim_time_ns="731.0" ratio_time="157256.82022875315" />
   </testsuite>
 </testsuites>

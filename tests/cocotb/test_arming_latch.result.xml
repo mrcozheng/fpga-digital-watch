@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333449" />
-    <testcase name="test_arming_latch" classname="tb_arming_latch" file="/workspace/tests/cocotb/tb_arming_latch.py" lineno="12" time="0.002465963363647461" sim_time_ns="261.0" ratio_time="105840.98849463405" />
+    <property name="random_seed" value="1779501816" />
+    <testcase name="test_arming_latch" classname="tb_arming_latch" file="/workspace/tests/cocotb/tb_arming_latch.py" lineno="12" time="0.0046498775482177734" sim_time_ns="261.0" ratio_time="56130.510383017994" />
   </testsuite>
 </testsuites>

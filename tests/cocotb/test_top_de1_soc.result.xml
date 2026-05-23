@@ -1,9 +1,9 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1779333488" />
-    <testcase name="test_sw_led_clk_mux" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="43" time="0.0005996227264404297" sim_time_ns="8.0" ratio_time="13341.722465208748" />
-    <testcase name="test_display_values_button3_low" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="61" time="0.0004589557647705078" sim_time_ns="21.0" ratio_time="45756.04363636364" />
-    <testcase name="test_display_values_button3_high" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="94" time="0.00039458274841308594" sim_time_ns="41.0" ratio_time="103907.22900302114" />
-    <testcase name="test_blanking" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="127" time="0.002294301986694336" sim_time_ns="281.0" ratio_time="122477.33804426894" />
+    <property name="random_seed" value="1779501853" />
+    <testcase name="test_sw_led_clk_mux" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="43" time="0.0006124973297119141" sim_time_ns="8.0" ratio_time="13061.281432463993" />
+    <testcase name="test_display_values_button3_low" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="61" time="0.0004956722259521484" sim_time_ns="21.0" ratio_time="42366.707070707074" />
+    <testcase name="test_display_values_button3_high" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="94" time="0.00039696693420410156" sim_time_ns="41.0" ratio_time="103283.16156156156" />
+    <testcase name="test_blanking" classname="tb_top_de1_soc" file="/workspace/tests/cocotb/tb_top_de1_soc.py" lineno="127" time="0.0012557506561279297" sim_time_ns="281.0" ratio_time="223770.53806721093" />
   </testsuite>
 </testsuites>
